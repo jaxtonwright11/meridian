@@ -54,7 +54,6 @@ export const PARTNERS: Partner[] = [
   { name: 'Bruin Formula Racing', logo: lg('bruin-formula-racing.svg'), w: 2713, h: 1915 },
   { name: 'Las Fotos Project', logo: lg('las-fotos-project.png'), w: 1899, h: 631, dark: true },
   { name: 'EnCorps', logo: lg('encorps.png'), w: 560, h: 143 },
-  { name: 'Youth Cinema Project', logo: lg('youth-cinema-project.png'), w: 327, h: 93 },
   { name: 'General Atomics', logo: lg('general-atomics.svg'), w: 422, h: 65, dark: true },
 ];
 /** The five shown in the footer. */

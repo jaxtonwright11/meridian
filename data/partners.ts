@@ -45,7 +45,6 @@ export const partners: Partner[] = [
   { name: 'EnCorps', group: 'Community Organizations', status: 'check', line: 'STEM fellows working the aerospace lab alongside students.' },
   { name: 'Project ECHO', group: 'Community Organizations', status: 'check', line: '' },
   { name: 'HOPE', group: 'Community Organizations', status: 'check', line: '' },
-  { name: 'Youth Cinema Project', group: 'Community Organizations', status: 'check', line: '' },
   { name: 'LA Clippers Foundation', group: 'Companies', status: 'live', line: 'Team gear and prizes for the room.' },
   { name: 'Petersen Automotive Museum', group: 'Companies', status: 'live', line: 'Bringing a 1955 Pontiac and a 1955 Bel Air to the floor, with staff, and sharing their summer internships with students.' },
   { name: 'Campaign Zero', group: 'Community Organizations', status: 'check', line: '' },
