@@ -50,7 +50,6 @@ export const PARTNERS: Partner[] = [
   { name: 'UCLA Career Center', logo: lg('ucla-career-center.svg'), w: 133, h: 43, dark: true, small: true },
   { name: 'UCLA SOLE', logo: lg('ucla-sole.svg'), w: 339, h: 86, dark: true },
   { name: 'UCLA Undergraduate Research Center', logo: lg('ucla-undergraduate-research-center.png'), w: 456, h: 70 },
-  { name: 'UCLA Design Media Arts', logo: lg('ucla-design-media-arts.svg'), w: 133, h: 43, dark: true, small: true },
   { name: 'Petersen Automotive Museum', logo: lg('petersen-automotive-museum.png'), w: 1500, h: 227 },
   { name: 'Bruin Formula Racing', logo: lg('bruin-formula-racing.svg'), w: 2713, h: 1915 },
   { name: 'Las Fotos Project', logo: lg('las-fotos-project.png'), w: 1899, h: 631, dark: true },
