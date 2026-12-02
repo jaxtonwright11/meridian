@@ -43,7 +43,6 @@ export const CONTACT = '/contact/';
 export interface Partner { name: string; logo: string; w: number; h: number; dark?: boolean; small?: boolean }
 const lg = (f: string) => `/logos/${f}`;
 export const PARTNERS: Partner[] = [
-  { name: 'USC Career Center', logo: lg('usc-career-center.png'), w: 340, h: 109 },
   { name: 'USC Latino Alumni Association', logo: lg('usc-latino-alumni-association.svg'), w: 379, h: 84, dark: true },
   { name: 'USC Neighborhood Academic Initiative', logo: lg('usc-neighborhood-academic-initiative.png'), w: 340, h: 109 },
   { name: 'USC Iovine and Young Academy', logo: lg('usc-iovine-young-academy.svg'), w: 517, h: 116, dark: true },
