@@ -342,7 +342,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   border-radius: 6px; padding: 26px 26px 24px; }
 .m-cards3 h3 { font-size: 26px; }
 
-/* Partners: tan cards */
+/* Tan cards */
 .m-pgrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .m-pcard { background: var(--tan-box); border: 1px solid var(--tan-line); border-left: 6px solid var(--gold); border-radius: 6px; padding: 20px 22px; }
 .m-pcard h3 { font-size: 21px; line-height: 1.2; margin-bottom: 8px; }
@@ -811,7 +811,7 @@ h2.m-eyebrow { line-height: 1.6; }
 @media (max-width: 900px) { .m-rot { display: none; } }
 @media (prefers-reduced-motion: reduce) { .m-rot-card { animation: none; } }
 
-/* ---- Post-event (Nov 2026): recap, gallery, executives in the room, partners ---- */
+/* ---- Post-event (Nov 2026): recap, gallery, executives in the room ---- */
 .m-hero-home h1.m-h1-line { font-size: clamp(34px, 4.6vw, 62px); max-width: 20ch; line-height: 1.06; }
 .m-recap { list-style: none; padding: 0; margin: 18px 0 0; display: grid; gap: 10px; max-width: 62ch; }
 .m-recap li { position: relative; padding-left: 22px; font-size: 19px; line-height: 1.5; color: var(--ink); }
@@ -826,12 +826,10 @@ h2.m-eyebrow { line-height: 1.6; }
 .m-execs .n { display: block; font-family: var(--font-fraunces), Georgia, serif; font-size: 20px; font-weight: 500; color: var(--heading); }
 .m-execs .t { display: block; margin-top: 4px; font-size: 15px; line-height: 1.4; color: var(--stone); }
 .m-execs-h { margin-top: 36px; font: 600 12px/1 var(--font-mono), monospace; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-deep); }
-.m-partners { list-style: none; padding: 0; margin: 20px 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 32px; }
-.m-partners li { padding: 16px 0; border-top: 1px solid var(--rule); font-family: var(--font-fraunces), Georgia, serif; font-size: 22px; color: var(--heading); }
 @media (max-width: 900px) { .m-execs { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 600px) {
   .m-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
-  .m-execs, .m-partners { grid-template-columns: 1fr; }
+  .m-execs { grid-template-columns: 1fr; }
   .m-recap li { font-size: 17px; }
 }
 
@@ -964,8 +962,6 @@ button.v-demo-photo { cursor: pointer; }
 @media (min-width: 701px) { .v-pair { grid-template-columns: 1fr 1fr; } }
 
 /* Names only. */
-.v-partners { display: grid; grid-template-columns: 1fr; gap: 32px; margin-top: 26px; }
-@media (min-width: 701px) { .v-partners { grid-template-columns: 1fr 1fr; gap: 40px 48px; } .v-partners-wide { grid-column: 1 / -1; } }
 .v-label { margin: 0 0 6px; font: 600 13px/1.4 var(--font-mono), monospace; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
 .v-names { list-style: none; margin: 0; padding: 0; }
 .v-names li { padding: 11px 0; border-bottom: 1px solid var(--rule); font-size: 18px; line-height: 1.35; color: var(--v-ink); }
@@ -1031,7 +1027,7 @@ button.v-demo-photo { cursor: pointer; }
 
 @media (max-width: 350px) { .m-header-in { padding-left: 12px; padding-right: 12px; } .m-header .v-btn-head { padding: 8px 9px; font-size: 12.5px; } }
 
-/* ---- Nov 22: home is the About page; gallery in portrait; partners in columns ---- */
+/* ---- Nov 22: home is the About page; gallery in portrait ---- */
 .v-two { display: grid; grid-template-columns: 1fr; gap: 36px; }
 @media (min-width: 801px) { .v-two { grid-template-columns: 1fr 1fr; gap: 64px; } }
 .v-hero-text .v-h1 { max-width: 20ch; }
@@ -1044,7 +1040,7 @@ button.v-demo-photo { cursor: pointer; }
 .v-page .v-credit a { font-weight: 600; }
 .v-credit a { display: inline-block; padding: 6px 0; }
 
-/* Nov 22 (handoff): contact select, centred last row, partner logos, company section, footer on phones */
+/* Nov 22 (handoff): contact select, centred last row, company section, footer on phones */
 
 /* Executive grid: flex so a short last row sits in the middle instead of leaving a hole. */
 .v-grid.v-grid-center { display: flex; flex-wrap: wrap; justify-content: center; }
@@ -1055,25 +1051,13 @@ button.v-demo-photo { cursor: pointer; }
 /* Team page: the photo and the cards were two full sections apart. */
 .v-section.v-tight-top { padding-top: 0; }
 
-/* Footer on phones: Meridian and More side by side; the brand block and Partners span both columns. */
+/* Footer on phones: Meridian and More side by side; the brand block spans both columns. */
 @media (max-width: 700px) {
   .m-footer .m-fgrid.v-fgrid { grid-template-columns: 1fr 1fr; gap: 24px 20px; }
   .m-footer .m-fgrid.v-fgrid > div:first-child, .m-footer .m-fgrid.v-fgrid > div:last-child { grid-column: 1 / -1; }
   .m-footer .v-fgrid li { margin-bottom: 0; }
 }
 
-/* Partner logos: one tile each, the organization's name under it. */
-.v-logos { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 14px; }
-@media (min-width: 701px) { .v-logos { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 26px 20px; } }
-@media (min-width: 1000px) { .v-logos { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
-.v-logo { display: flex; flex-direction: column; gap: 8px; }
-.v-logo-box { display: flex; align-items: center; justify-content: center; height: 104px; padding: 18px 20px; border-radius: 10px; background: #fff; border: 1px solid var(--rule); }
-.v-logo-dark .v-logo-box { background: #3B2A18; border-color: #3B2A18; }
-.v-logo-box img { display: block; max-width: 86%; max-height: 50px; width: auto; height: auto; object-fit: contain; }
-.v-logo-name { font-size: 14.5px; line-height: 1.35; color: var(--v-ink); }
-@media (max-width: 700px) { .v-logo-box { height: 84px; padding: 14px; } .v-logo-box img { max-height: 40px; } }
-.v-logo-small .v-logo-box img { max-height: 34px; }
-@media (max-width: 700px) { .v-logo-small .v-logo-box img { max-height: 28px; } }
 
 /* Footer, Nov 22: short. Wordmark and tagline beside one wrapping row of links; contact and copyright on the last line. */
 .m-footer.v-foot { padding: 36px 0 20px; }

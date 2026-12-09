@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { pageMeta } from '@/lib/meta';
 import { Nav } from '@/components/Nav';
 import { Footer } from '@/components/Footer';
-import { Gallery, PartnersBlock } from '@/components/site/recap';
+import { Gallery } from '@/components/site/recap';
 import { CONFERENCE_DATE, STUDENTS, EXECUTIVES, STARTUPS, ROOM_PHOTO } from '@/data/recap';
 
 export const metadata: Metadata = pageMeta(
@@ -42,16 +42,8 @@ export default function ConferencePage() {
             <h2 id="photos-h" className="v-h2">The day</h2>
             <p className="v-lead">
               Dr. Bob Dodge spoke to the full room. Then the executives got to know students, by field.
-              The Petersen Automotive Museum brought cars, and Bruin Formula Racing&rsquo;s car was there.
             </p>
             <Gallery />
-          </div>
-        </section>
-
-        <section className="v-section v-tint" aria-labelledby="partners-h">
-          <div className="v-wrap">
-            <h2 id="partners-h" className="v-h2">Partners</h2>
-            <PartnersBlock />
           </div>
         </section>
 

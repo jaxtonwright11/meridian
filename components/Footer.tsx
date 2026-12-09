@@ -2,7 +2,6 @@ import { SITE_NAME } from '@/config';
 import { TAGLINE, EMAIL, INSTAGRAM, LINKEDIN } from '@/data/recap';
 
 // Short on purpose: wordmark and tagline, one wrapping row of links, contact on the bottom line.
-// Partners are on the home page, so the footer does not list them.
 const links = [
   ['About', '/'], ['November 14', '/conference/'], ['Demo Day', '/demo-day/'], ['Team', '/team/'],
   ['Contact', '/contact/'], ['Before Meridian', '/past/'], ['Terms', '/terms/'], ['Privacy', '/privacy/'],

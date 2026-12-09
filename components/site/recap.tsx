@@ -1,5 +1,5 @@
 import {
-  EXECS_IN_ROOM, PARTNERS, PHOTOS, PHOTOGRAPHERS, STUDENTS, EXECUTIVES, STARTUPS,
+  EXECS_IN_ROOM, PHOTOS, PHOTOGRAPHERS, STUDENTS, EXECUTIVES, STARTUPS,
   CONFERENCE_DATE, JOIN_TEAM_MAILTO, JOIN_TEAM_LINE, TEAM_PHOTO,
   FOUNDER_BIO, FOUNDER_INSTAGRAM, FOUNDER_LINKEDIN, type ExecInRoom,
 } from '@/data/recap';
@@ -61,23 +61,6 @@ export function Gallery({ limit, credit = true }: { limit?: number; credit?: boo
       </div>
       {credit && <PhotoCredit />}
     </div>
-  );
-}
-
-/**
- * Partners: each organization's own logo, unedited, with its name under it (four share a
- * USC or UCLA parent logo, so the name is what tells them apart). White logos sit on a dark tile.
- */
-export function PartnersBlock() {
-  return (
-    <ul className="v-logos">
-      {PARTNERS.map((p) => (
-        <li key={p.name} className={['v-logo', p.dark && 'v-logo-dark', p.small && 'v-logo-small'].filter(Boolean).join(' ')}>
-          <span className="v-logo-box"><img src={p.logo} alt="" width={p.w} height={p.h} loading="lazy" /></span>
-          <span className="v-logo-name">{p.name}</span>
-        </li>
-      ))}
-    </ul>
   );
 }
 
