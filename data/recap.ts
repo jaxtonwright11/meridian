@@ -35,29 +35,6 @@ export const JOIN_TEAM_LINE = "Meridian's team works across partnerships, softwa
  */
 export const CONTACT = '/contact/';
 
-/**
- * Partners: each organization's own logo file, unedited (sources in the "Asset sources" doc in
- * Drive, Nov 22). `dark`: the logo is white, so it sits on a dark tile. `small`: a bare wordmark, drawn smaller so it doesn't outweigh the rest. Four share a USC or UCLA
- * parent logo, so every tile shows the name too. Never list the UCLA Black Alumni Association.
- */
-export interface Partner { name: string; logo: string; w: number; h: number; dark?: boolean; small?: boolean }
-const lg = (f: string) => `/logos/${f}`;
-export const PARTNERS: Partner[] = [
-  { name: 'USC Latino Alumni Association', logo: lg('usc-latino-alumni-association.svg'), w: 379, h: 84, dark: true },
-  { name: 'USC Neighborhood Academic Initiative', logo: lg('usc-neighborhood-academic-initiative.png'), w: 340, h: 109 },
-  { name: 'USC Iovine and Young Academy', logo: lg('usc-iovine-young-academy.svg'), w: 517, h: 116, dark: true },
-  { name: 'UCLA Career Center', logo: lg('ucla-career-center.svg'), w: 133, h: 43, dark: true, small: true },
-  { name: 'UCLA SOLE', logo: lg('ucla-sole.svg'), w: 339, h: 86, dark: true },
-  { name: 'UCLA Undergraduate Research Center', logo: lg('ucla-undergraduate-research-center.png'), w: 456, h: 70 },
-  { name: 'Petersen Automotive Museum', logo: lg('petersen-automotive-museum.png'), w: 1500, h: 227 },
-  { name: 'Bruin Formula Racing', logo: lg('bruin-formula-racing.svg'), w: 2713, h: 1915 },
-  { name: 'Las Fotos Project', logo: lg('las-fotos-project.png'), w: 1899, h: 631, dark: true },
-  { name: 'EnCorps', logo: lg('encorps.png'), w: 560, h: 143 },
-  { name: 'General Atomics', logo: lg('general-atomics.svg'), w: 422, h: 65, dark: true },
-];
-/** The five shown in the footer. */
-export const PARTNERS_SHORT = PARTNERS.slice(0, 5);
-
 export interface ExecInRoom { name: string; title: string; photo?: string; alt?: string }
 const ex = (slug: string) => `/opt/nov14/exec/${slug}.webp`;
 

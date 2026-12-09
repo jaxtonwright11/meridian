@@ -68,12 +68,12 @@ export default function TermsPage() {
 
                 <h2>9. This Website</h2>
                 <p>
-                  The Meridian name, logo, writing, and photos on this site belong to Meridian or are used with permission. Partner names and logos belong to their owners and appear to show who took part with Meridian. Do not copy or reuse them without permission.
+                  The Meridian name, logo, writing, and photos on this site belong to Meridian or are used with permission. Organization names and logos belong to their owners. Do not copy or reuse them without permission.
                 </p>
 
                 <h2>10. The November 14, 2026 Conference</h2>
                 <p>
-                  The conference was free, with no ticket, fee, or anything sold. Seats were capped at 400, and each attendee registered individually. Attendees agreed on the registration form to the code of conduct, photography and filming, sharing what they were looking for with attending executives and partners, an optional and opt-in attendee directory, and parent or guardian consent for attendees under 18. Zoom attendees followed the same code of conduct and agreed not to record or redistribute other attendees without consent. These points are kept here as a record.
+                  The conference was free, with no ticket, fee, or anything sold. Seats were capped at 400, and each attendee registered individually. Attendees agreed on the registration form to the code of conduct, photography and filming, sharing what they were looking for with attending executives, an optional and opt-in attendee directory, and parent or guardian consent for attendees under 18. Zoom attendees followed the same code of conduct and agreed not to record or redistribute other attendees without consent. These points are kept here as a record.
                 </p>
 
                 <h2>11. Assumption of Risk and Liability</h2>

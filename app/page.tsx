@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { Nav } from '@/components/Nav';
 import { Footer } from '@/components/Footer';
 import { MovedAnchors } from '@/components/MovedAnchors';
-import { ExecGrid, Gallery, PartnersBlock, FounderStory, JoinTeam } from '@/components/site/recap';
+import { ExecGrid, Gallery, FounderStory, JoinTeam } from '@/components/site/recap';
 import {
   HEADLINE, WHAT_LINE, ROOM_PHOTO, STUDENTS, EXECUTIVES, STARTUPS,
 } from '@/data/recap';
@@ -60,13 +60,6 @@ export default function Home() {
         <section className="v-section" aria-label="Photos from November 14">
           <div className="v-wrap">
             <Gallery limit={4} />
-          </div>
-        </section>
-
-        <section className="v-section v-tint" id="partners" aria-labelledby="partners-h">
-          <div className="v-wrap">
-            <h2 id="partners-h" className="v-h2">Partners</h2>
-            <PartnersBlock />
           </div>
         </section>
 
