@@ -6,7 +6,9 @@ Next.js 14 with TypeScript. Vercel deploys main to meridianventura.com.
 - `npm run build` is the main check. It takes about 40 seconds.
 - `npx tsc --noEmit` is the fast check, about 5 seconds.
 - `npm run lint` isn't set up. Skip it.
-- Shared wording is in `lib/copy.ts`, dates and links in `config.ts`, people and lists in `data/`, pages in `app/`.
+- Live facts are in `data/recap.ts`: company lines, conference date, headcounts, contact and social links, executives, photos. The team is in `data/team.ts`.
+- `config.ts` only feeds the site name and the contact form address. The rest of it, and `lib/copy.ts`, are left over from before the conference.
+- Some pages also type November 14 directly. For a date, name or number change, search the whole repo for the old value and update every live copy.
 - `meridian-update-guide.md` and `LAUNCH-STATUS.md` describe the old site. Ignore them.
 
 ## Copy
