@@ -28,7 +28,7 @@ export default function TermsPage() {
               <div className={styles.body}>
                 <h2>1. About Meridian</h2>
                 <p>
-                  Meridian is a company that connects executives with top student talent. These terms cover meridianventura.com, the Meridian network, and the conference Meridian launched with on November 14, 2026. Using this site, joining the network, or attending a Meridian event means you agree to them.
+                  Meridian is a company that brings executives and founders into a room with college and graduate students. These terms cover meridianventura.com, the Meridian network, and the conference Meridian launched with on November 14, 2026. Using this site, joining the network, or attending a Meridian event means you agree to them.
                 </p>
 
                 <h2>2. The Meridian Network</h2>
