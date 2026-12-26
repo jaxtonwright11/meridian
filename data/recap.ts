@@ -134,4 +134,4 @@ export const STARTUPS_LIST: Startup[] = [
 ];
 
 /** Founder bio: the wording from before the rewrite, restored (Jax, Nov 22). Its later sentences were about plans for November 14 and are left out. */
-export const FOUNDER_BIO = 'Jaxton Wright is the founder of Meridian. He grew up in Oxnard, California, and studies Honors Economics and Political Science at UC Berkeley. In July 2025 he gave a speech at Harvard on AI and policy. He founded Meridian to bring executives and students into the same room, and it launched with a conference that brought 20 executives and 400 students together at UCLA, in collaboration with USC.';
+export const FOUNDER_BIO = 'Jaxton Wright grew up in Oxnard, California, and is in UC Berkeley\u2019s class of 2028, in Honors Economics and Political Science. In July 2025 he gave a speech at Harvard on AI and policy. He founded Meridian in 2026.';

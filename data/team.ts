@@ -32,7 +32,7 @@ export const founder: TeamMember = {
   name: 'Jaxton Wright',
   role: 'Founder',
   school: 'UC Berkeley',
-  year: 'Junior',
+  year: 'Class of 2028',
   major: 'Honors Economics and Political Science',
   approved: true,
   photo: p('jaxton-wright'),

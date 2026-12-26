@@ -1071,3 +1071,7 @@ button.v-demo-photo { cursor: pointer; }
 .v-foot .v-foot-contact { margin: 0; display: flex; flex-wrap: wrap; gap: 0 20px; font-size: 14.5px; }
 .v-foot .v-foot-contact a { min-height: 40px; }
 @media (max-width: 700px) { .v-foot-links { gap: 0 18px; } }
+
+/* Header and footer line up with the page content (Dec 26) */
+.m-header-in, .m-footer.v-foot .m-wrap { max-width: 1200px; }
+@media (max-width: 900px) { .m-header-in, .m-footer.v-foot .m-wrap { padding-left: 20px; padding-right: 20px; } }

@@ -3,11 +3,10 @@
 import { useEffect, useRef } from 'react';
 import { usePathname } from 'next/navigation';
 import { SITE_NAME } from '@/config';
-import { JOIN_TEAM_MAILTO } from '@/data/recap';
 
-// Header on every page: wordmark, four sections, Contact us and Join the team.
-// Desktop: the sections sit in the header. Phones: the header keeps the wordmark and
-// Join the team, and the sections show as a row of tabs under it.
+// Header on every page: wordmark, four sections, Contact us and Get the date (the form at
+// the end of the home page). Desktop: the sections sit in the header. Phones: they show as
+// a row of tabs under it.
 const items = [
   { href: '/', label: 'About', match: ['/'] },
   { href: '/conference/', label: 'November 14', match: ['/conference'] },
@@ -41,8 +40,8 @@ export function Nav({ trail }: { trail?: { label: string; href?: string }[]; hom
             {SITE_NAME}<span>.</span>
           </a>
           <span className="v-head-actions">
-            <a className="v-btn v-btn-head" href="/contact/">Contact us</a>
-            <a className="v-btn v-btn-head v-btn-line" href={JOIN_TEAM_MAILTO}>Join the team</a>
+            <a className="v-btn v-btn-head v-btn-line" href="/contact/">Contact us</a>
+            <a className="v-btn v-btn-head" href="/#next">Get the date</a>
           </span>
           <nav className="m-nav" aria-label="Main">
             {items.map((i) => (
