@@ -7,7 +7,7 @@ import {
 /** What happened on November 14, in a few short lines. */
 export const RECAP_LINES = [
   `On ${CONFERENCE_DATE}, ${STUDENTS} students and ${EXECUTIVES} executives met at UCLA, in collaboration with USC.`,
-  'Executives got to know students by field, for who they are and not their resumes.',
+  'Executives got to know students, for who they are and not their resumes.',
   `${STARTUPS} student startups pitched at Demo Day.`,
 ];
 

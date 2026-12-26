@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { Fraunces, Hanken_Grotesk, Spline_Sans_Mono } from 'next/font/google';
+import localFont from 'next/font/local';
 import './globals.css';
 import './site.css';
 import { SITE_NAME } from '@/config';
@@ -7,32 +7,16 @@ import { COMPANY_LINE, PROOF_LINE, INSTAGRAM, LINKEDIN } from '@/data/recap';
 import { OG_IMAGE } from '@/lib/meta';
 import { RevealOnScroll } from '@/components/RevealOnScroll';
 
-const fraunces = Fraunces({
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700'],
-  variable: '--font-fraunces',
-  display: 'swap',
-});
-
-const hanken = Hanken_Grotesk({
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700'],
-  variable: '--font-hanken',
-  display: 'swap',
-});
-
-const splineMono = Spline_Sans_Mono({
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700'],
-  variable: '--font-mono',
-  display: 'swap',
-});
+// Fonts live in the repo so a build never waits on Google.
+const fraunces = localFont({ src: './fonts/fraunces.woff2', weight: '100 900', variable: '--font-fraunces', display: 'swap' });
+const hanken = localFont({ src: './fonts/hanken-grotesk.woff2', weight: '100 900', variable: '--font-hanken', display: 'swap' });
+const splineMono = localFont({ src: './fonts/spline-sans-mono.woff2', weight: '300 700', variable: '--font-mono', display: 'swap' });
 
 // One canonical description everywhere (meta, og, twitter).
 const DESCRIPTION = `${COMPANY_LINE} ${PROOF_LINE}`;
 
-const HOME_TITLE = 'Meridian | Connecting Executives With Top Student Talent';
-const SHARE_TITLE = 'Meridian: Connecting Executives With Top Student Talent';
+const HOME_TITLE = 'Meridian: Executives, founders and students in one room';
+const SHARE_TITLE = 'Meridian: Executives, founders and students in one room';
 
 
 export const metadata: Metadata = {

@@ -1,12 +1,12 @@
 // Facts about Meridian and the conference it launched with. Every page reads these, so a
 // change here changes the whole site. Use only facts Jax has confirmed.
 
-export const COMPANY_LINE = 'Meridian is a company that connects executives with top student talent.';
+export const COMPANY_LINE = 'Meridian is a company that brings executives and founders into a room with college and graduate students.';
 /** Footer tagline. */
-export const TAGLINE = 'A company that connects executives with top student talent.';
-export const HEADLINE = 'Meridian connects executives with top student talent.';
+export const TAGLINE = 'A company that brings executives and founders into a room with college and graduate students.';
+export const HEADLINE = 'Meridian brings executives and founders into a room with college and graduate students.';
 /** What Meridian does. Company first, not conference first. */
-export const WHAT_LINE = 'Meridian connects executives with top student talent. Executives meet students in their field, in person, and get to know them for who they are, not their resumes. Companies get an early look at strong students, and executives meet each other. Afterward, Meridian makes the introductions both sides ask for.';
+export const WHAT_LINE = 'Meridian brings executives and founders into a room with college and graduate students. Executives get to know students for who they are, not their resumes, and they meet each other too.';
 
 /** 400, everywhere, not "close to 400" (Jax, Nov 21). */
 export const STUDENTS = '400';
@@ -41,7 +41,7 @@ const ex = (slug: string) => `/opt/nov14/exec/${slug}.webp`;
 /**
  * Executives, in the order Jax set (Nov 22). Titles match the stage slides: use them exactly.
  * Portraits where we have one, otherwise the best photo from the day. No "by Zoom" label.
- * Kheris Rogers attended but is not listed (Jax, Nov 22).
+ * Kheris Rogers: name and company only, no photo (Jax, Dec 1).
  * TODO(jax): headshots still wanted for Anthony Mendoza and Dr. Shanna Shaked.
  * David Meltzer and Troy Palmquist: portraits supplied by Jax (Nov 22).
  */
@@ -52,7 +52,7 @@ export const EXECS_IN_ROOM: ExecInRoom[] = [
   { name: 'Anthony Mendoza', title: 'VP of Candles, Bath & Body Works', photo: ex('anthony-mendoza'), alt: 'Anthony Mendoza' },
   { name: 'Carlos Gonzales', title: 'Vice President of Manufacturing, The Peggs Company', photo: ex('carlos-gonzales'), alt: 'Carlos Gonzales' },
   { name: 'Paul C. Pereira, JD', title: 'SVP, Patient Advocacy and Government Affairs, Ardelyx', photo: '/opt/people/paul-pereira.webp', alt: 'Paul C. Pereira, JD' },
-  { name: 'Dr. Naveen Vetcha', title: 'NASA Marshall Space Flight Center', photo: '/opt/people/naveen-vetcha.webp', alt: 'Dr. Naveen Vetcha' },
+  { name: 'Dr. Naveen Vetcha', title: 'Amentum, on contract at NASA Marshall Space Flight Center', photo: '/opt/people/naveen-vetcha.webp', alt: 'Dr. Naveen Vetcha' },
   { name: 'Joe Killinger', title: 'Co-founder, Commercial Brokers International', photo: '/opt/people/joe-killinger.webp', alt: 'Joe Killinger' },
   { name: 'Jody Stiger', title: 'Deputy Chief, Administrative Services Division, LA Metro Police Department of Public Safety', photo: ex('jody-stiger'), alt: 'Jody Stiger' },
   { name: 'Dr. Ellen Junn', title: 'Former President, California State University, Stanislaus', photo: '/opt/people/ellen-junn.webp', alt: 'Dr. Ellen Junn' },
@@ -65,6 +65,7 @@ export const EXECS_IN_ROOM: ExecInRoom[] = [
   { name: 'Troy Palmquist', title: 'Founder, HomeCode Advisors', photo: ex('troy-palmquist'), alt: 'Troy Palmquist' },
   { name: 'Tony Hsieh', title: 'Founder, Shriller Creative; comedian and TEDx speaker', photo: '/opt/people/tony-shriller.webp', alt: 'Tony Hsieh' },
   { name: 'Julian Lewis', title: 'Board Member, EnCorps', photo: ex('julian-lewis'), alt: 'Julian Lewis' },
+  { name: 'Kheris Rogers', title: "Founder, Flexin' In My Complexion" },
 ];
 
 export interface Photo { src: string; alt: string }
@@ -113,9 +114,9 @@ export const STARTUPS_LIST: Startup[] = [
     photos: [{ src: d('squaloo-2'), alt: 'The Squaloo founder smiling at the podium' }, { src: d('squaloo-1'), alt: 'The Squaloo founder pitching at the podium' }] },
   { slug: 'cat-counselor', name: 'Cat Counselor', founders: 'Yin Qiao Zhang (USC) and team', line: 'A cozy mobile game that turns anxiety-coping worksheets into minigames.',
     photos: [{ src: d('cat-counselor-1'), alt: 'The Cat Counselor founder pitching at the podium, with a slide beside her' }, { src: d('cat-counselor-2'), alt: 'The Cat Counselor pitch, seen from the side of the stage' }] },
-  // Photos cleared by Jax (Nov 22): the founders and families are fine with them. Names still not published.
-  { slug: 'safe-pulse', name: 'Safe Pulse', line: 'A wristband that helps caregivers look after people living with dementia.',
-    photos: [{ src: d('safe-pulse-1'), alt: 'The Safe Pulse team pitching on stage' }, { src: d('safe-pulse-2'), alt: 'The Safe Pulse team on stage beside the podium' }] },
+  // The team is never named. Photos cleared by Jax (Nov 22).
+  { slug: 'student-health', name: 'A student health startup', line: 'A wristband that helps caregivers look after people living with dementia.',
+    photos: [{ src: d('student-health-1'), alt: 'The team pitching on stage' }, { src: d('student-health-2'), alt: 'The team on stage beside the podium' }] },
   { slug: 'project-play', name: 'Project Play', founders: 'Rila He (USC)', line: 'Gets you playing your favorite song in under 15 minutes.',
     photos: [{ src: d('project-play-1'), alt: 'The Project Play founder pitching, holding a small keyboard' }, { src: d('project-play-2'), alt: 'The Project Play founder at the microphone' }] },
   { slug: 'blendwell', name: 'BlendWell', founders: 'Ian Robinson', line: "A smoothie app that builds blends from what's already in your kitchen and your goals.",
@@ -133,4 +134,4 @@ export const STARTUPS_LIST: Startup[] = [
 ];
 
 /** Founder bio: the wording from before the rewrite, restored (Jax, Nov 22). Its later sentences were about plans for November 14 and are left out. */
-export const FOUNDER_BIO = 'Jaxton Wright is the founder of Meridian. He grew up in Oxnard, California, and studies Honors Economics and Political Science at UC Berkeley. In July 2025 he gave a speech at Harvard on AI and policy. He founded Meridian to connect executives with top student talent, and it launched with a conference that brought 20 executives and 400 students together at UCLA, in collaboration with USC.';
+export const FOUNDER_BIO = 'Jaxton Wright is the founder of Meridian. He grew up in Oxnard, California, and studies Honors Economics and Political Science at UC Berkeley. In July 2025 he gave a speech at Harvard on AI and policy. He founded Meridian to bring executives and students into the same room, and it launched with a conference that brought 20 executives and 400 students together at UCLA, in collaboration with USC.';

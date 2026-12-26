@@ -22,7 +22,7 @@ export default function ConferencePage() {
             <h1 className="v-h1">November 14, 2026.</h1>
             <p className="v-lead">
               Meridian launched with a conference at UCLA, in collaboration with USC. {STUDENTS} students
-              and {EXECUTIVES} executives took part. Executives got to know students by field, for who they are and not their resumes,
+              and {EXECUTIVES} executives took part. Executives got to know students, for who they are and not their resumes,
               and {STARTUPS} student startups pitched at Demo Day.
             </p>
             <p className="v-links">
@@ -41,7 +41,7 @@ export default function ConferencePage() {
           <div className="v-wrap">
             <h2 id="photos-h" className="v-h2">The day</h2>
             <p className="v-lead">
-              Dr. Bob Dodge spoke to the full room. Then the executives got to know students, by field.
+              Dr. Bob Dodge spoke to the full room. Then the executives got to know students.
             </p>
             <Gallery />
           </div>
