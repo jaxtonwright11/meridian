@@ -1,5 +1,5 @@
 // Sample tables for the home page. The requests are made up and the page says so.
-// The jobs on the gold cards are real: each one was on the November 14 list.
+// The executive jobs are real: each one was on the November 14 list.
 export interface Seat { field: string; ask: string }
 export interface SampleTable { id: string; you: Seat; others: [Seat, Seat, Seat, Seat]; guest: string; why: string }
 

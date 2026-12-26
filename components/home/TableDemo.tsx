@@ -16,20 +16,24 @@ export function TableDemo() {
     { ...t.you, kind: 'you' as const },
     { ...t.others[0], kind: 'other' as const },
     { ...t.others[1], kind: 'other' as const },
-    { field: t.guest, ask: '', kind: 'guest' as const },
+    { field: 'Executive', ask: t.guest, kind: 'guest' as const },
     { ...t.others[2], kind: 'other' as const },
     { ...t.others[3], kind: 'other' as const },
   ];
 
   return (
     <div className={s.demo}>
-      <div className={s.picker} role="group" aria-label="Four sample requests">
+      <div className={s.pickerWrap}>
+      <p className={s.pickerHead} id="pick-h">Four sample requests. Each one makes a different table.</p>
+      <div className={s.picker} role="group" aria-labelledby="pick-h">
         {TABLES.map((x, n) => (
           <button key={x.id} type="button" className={s.pick} aria-pressed={n === i} onClick={() => setI(n)}>
             <span className={s.pickField}>{x.you.field}</span>
             <span className={s.pickAsk}>{x.you.ask}</span>
+            <span className={s.pickGo} aria-hidden="true">{n === i ? 'Seated' : 'See the table'}</span>
           </button>
         ))}
+      </div>
       </div>
       <div className={s.tableWrap} aria-live="polite">
         <div className={s.table}>
@@ -38,8 +42,7 @@ export function TableDemo() {
             {cards.map((c, n) => (
               <li key={`${t.id}-${n}`} className={`${s.seat} ${s[c.kind]}`} style={{ ['--n' as string]: n }}>
                 <span className={s.seatField}>{c.field}</span>
-                {c.ask && <span className={s.seatAsk}>{c.ask}</span>}
-                {c.kind === 'guest' && <span className={s.seatAsk}>Sits here first</span>}
+                <span className={s.seatAsk}>{c.ask}</span>
               </li>
             ))}
           </ul>

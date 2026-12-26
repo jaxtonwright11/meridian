@@ -13,8 +13,8 @@ import s from '@/components/home/Home.module.css';
 
 export const metadata: Metadata = { alternates: { canonical: '/' } };
 
-const DAY = '/opt/nov14/day/';
-const SHOWN = ['cardiostat', 'squaloo', 'turtle', 'cat-counselor'];
+const DAY = '/opt/nov14/gallery/';
+const SHOWN = ['cardiostat', 'squaloo', 'project-play', 'turtle'];
 
 export default function Home() {
   return (
@@ -28,38 +28,41 @@ export default function Home() {
               <span>Every resume reads well now.</span> <span>So we put people in a room.</span>
             </h1>
             <div className={s.openRow}>
-              <p className={s.p}>{COMPANY_LINE}</p>
+              <p className={s.p}>
+                {COMPANY_LINE} Students come for a job, a mentor or a way into a field. It’s free for them.
+              </p>
               <div className={s.actions}>
-                <a className={s.btn} href="#next">Get the date</a>
+                <a className={s.btn} href="#next">Hear about the next one</a>
                 <a href="/conference/">See November 14</a>
               </div>
             </div>
           </div>
-          <figure className={s.photo}>
-            <picture>
-              <source media="(max-width: 700px)" srcSet="/opt/nov14/home/room-phone.webp" />
-              <img src="/opt/nov14/home/room-wide.webp" width={2200} height={923} fetchPriority="high"
-                alt="Jaxton Wright on stage at UCLA, speaking to a full room of students and executives at round tables" />
-            </picture>
-            <figcaption className={s.wrap}>
-              <span className={s.cap}>
-                November 14, 2026 at UCLA, in collaboration with USC. {EXECUTIVES} executives, {STUDENTS} students and {STARTUPS} student startups.
-              </span>
-            </figcaption>
-          </figure>
+          <picture className={s.photo}>
+            <source media="(max-width: 700px)" srcSet="/opt/nov14/home/room-phone.webp" />
+            <img src="/opt/nov14/home/room-wide.webp" width={2200} height={934} fetchPriority="high"
+              alt="Jaxton Wright on stage at UCLA, speaking to a full room of students and executives at round tables" />
+          </picture>
+          <div className={`${s.wrap} ${s.facts}`}>
+            <dl className={s.stats}>
+              <div><dt>executives</dt><dd>{EXECUTIVES}</dd></div>
+              <div><dt>students</dt><dd>{STUDENTS}</dd></div>
+              <div><dt>student startups</dt><dd>{STARTUPS}</dd></div>
+            </dl>
+            <p className={s.cap}>November 14, 2026 at UCLA, in collaboration with USC.</p>
+          </div>
         </section>
 
         <section className={s.dark} id="about" aria-labelledby="table-h">
           <div className={s.wrap}>
             <div className={s.darkHead}>
-              <h2 id="table-h" className={s.h2}>We seat people by what they ask.</h2>
+              <h2 id="table-h" className={s.h2}>Next time, the question picks the table.</h2>
               <p className={s.p}>
-                After the conference, 45 students asked us to help them reach an executive. They already knew who.
-                At the next Meridian, every student sends one request first, and we make the tables from those.
+                After the conference, 45 students told us who they wanted to talk to. So at the next Meridian,
+                every student sends one request first, and we make the tables from those.
               </p>
             </div>
             <TableDemo />
-            <p className={s.note}>These requests are samples. The jobs on the gold cards are real, from the November 14 list.</p>
+            <p className={s.note}>The executive’s job on each table is real, from the November 14 list.</p>
           </div>
         </section>
 
@@ -67,7 +70,7 @@ export default function Home() {
           <div className={s.wrap}>
             <div className={s.execHead}>
               <h2 id="execs-h" className={s.h2}>The VP of Candles came. So did a deputy police chief.</h2>
-              <p className={s.p}>{EXECUTIVES} executives took part on November 14. They met students, and they met each other.</p>
+              <p className={s.p}>{EXECUTIVES} executives took part. They met students, and they met each other.</p>
             </div>
             <ul className={s.people} tabIndex={0} aria-label="Executives who took part">
               {EXECS_IN_ROOM.map((e) => (
@@ -81,29 +84,29 @@ export default function Home() {
               ))}
             </ul>
             <div className={s.shots}>
-              <img src={`${DAY}dodge-story.webp`} alt="Dr. Bob Dodge telling a story to a student" width={960} height={1200} loading="lazy" />
-              <img src={`${DAY}kang-student.webp`} alt="Michael Kang in conversation with a student" width={960} height={1200} loading="lazy" />
-              <img src={`${DAY}tony-crowd.webp`} alt="Tony Hsieh talking with students by the windows" width={960} height={1200} loading="lazy" />
+              <img src={`${DAY}mendoza.webp`} alt="Anthony Mendoza, VP of Candles at Bath &amp; Body Works, talking with a circle of students" width={1200} height={800} loading="lazy" />
+              <img src={`${DAY}dodge.webp`} alt="Dr. Bob Dodge telling a story to a student" width={1200} height={800} loading="lazy" />
+              <img src={`${DAY}kang.webp`} alt="Michael Kang in conversation with a student" width={1200} height={800} loading="lazy" />
             </div>
             <PhotoCredit />
           </div>
         </section>
 
         <section className={s.app} aria-labelledby="app-h">
-          <div className={`${s.wrap} ${s.appRow}`}>
-            <div className={s.appText}>
-              <h2 id="app-h" className={s.h2}>One account for the whole evening.</h2>
+          <div className={s.wrap}>
+            <div className={s.appHead}>
+              <h2 id="app-h" className={s.h2}>Know who’s in the room.</h2>
               <p className={s.p}>
-                At the next Meridian, people apply with their profile, check in at the door, see who is in the room
-                and keep in touch with the people they met.
+                At the next Meridian, everyone has one account. People apply with a profile, check in at the door,
+                see who’s there and keep in touch with the people they met.
               </p>
-              <p className={s.credit}>A first look. The people in it are made up.</p>
             </div>
-            <div className={s.phones}>
+            <div className={s.phones} tabIndex={0} role="group" aria-label="Three screens from the Meridian account">
               <img src="/opt/app/profile.webp" alt="Phone screen: a student’s profile, with what they are working toward and the one thing they want help with" width={780} height={1688} loading="lazy" />
               <img src="/opt/app/three-people.webp" alt="Phone screen: three people to find at the event, with one line on why each" width={780} height={1688} loading="lazy" />
               <img src="/opt/app/morning-after.webp" alt="Phone screen: the four people you met, with a button to keep in touch" width={780} height={1688} loading="lazy" />
             </div>
+            <p className={s.cap}>A first look. The people in it are made up.</p>
           </div>
         </section>
 
@@ -127,7 +130,7 @@ export default function Home() {
 
         <section className={s.founder} id="founder" aria-labelledby="founder-h">
           <div className={`${s.wrap} ${s.founderRow}`}>
-            <img src={`${DAY}founder-podium.webp`} alt="Jaxton Wright leaning on the podium before the conference" width={960} height={1200} loading="lazy" />
+            <img src="/opt/people/jaxton-wright.webp" alt="Jaxton Wright, founder of Meridian" width={800} height={800} loading="lazy" />
             <div>
               <h2 id="founder-h" className={s.h2}>The founder</h2>
               <p className={s.bio}>{FOUNDER_BIO}</p>
@@ -144,11 +147,22 @@ export default function Home() {
           <div className={`${s.wrap} ${s.nextRow}`}>
             <div className={s.nextText}>
               <h2 id="next-h" className={s.h2}>Next: Los&nbsp;Angeles, 2027.</h2>
-              <p className={s.p}>A smaller evening, so everyone gets a seat at a table. Free for college and graduate students.</p>
-              <p className={s.small}>We use what you send to tell you the date and to plan the tables. <a href="/privacy/">Privacy</a></p>
-              <p className={s.small}>Executives and companies: <a href="/contact/">Contact us</a></p>
+              <p className={s.p}>A smaller evening, with assigned tables.</p>
+              <dl className={s.who}>
+                <div>
+                  <dt>Students</dt>
+                  <dd>College and graduate, 18 and over. Free.</dd>
+                </div>
+                <div>
+                  <dt>Executives and founders</dt>
+                  <dd>One evening. Each student at the table brings one request. <a href="/contact/">Contact us</a></dd>
+                </div>
+              </dl>
             </div>
-            <DateForm />
+            <div>
+              <DateForm />
+              <p className={s.small}>We use this to tell you the date and to plan the tables. <a href="/privacy/">Privacy</a></p>
+            </div>
           </div>
         </section>
       </main>

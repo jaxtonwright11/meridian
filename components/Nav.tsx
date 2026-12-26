@@ -4,7 +4,7 @@ import { useEffect, useRef } from 'react';
 import { usePathname } from 'next/navigation';
 import { SITE_NAME } from '@/config';
 
-// Header on every page: wordmark, four sections, Contact us and Get the date (the form at
+// Header on every page: wordmark, four sections, Contact us and The next one (the form at
 // the end of the home page). Desktop: the sections sit in the header. Phones: they show as
 // a row of tabs under it.
 const items = [
@@ -41,7 +41,7 @@ export function Nav({ trail }: { trail?: { label: string; href?: string }[]; hom
           </a>
           <span className="v-head-actions">
             <a className="v-btn v-btn-head v-btn-line" href="/contact/">Contact us</a>
-            <a className="v-btn v-btn-head" href="/#next">Get the date</a>
+            <a className="v-btn v-btn-head" href="/#next">The next one</a>
           </span>
           <nav className="m-nav" aria-label="Main">
             {items.map((i) => (

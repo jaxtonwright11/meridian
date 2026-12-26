@@ -22,11 +22,11 @@ export function DateForm() {
     }
   }
 
-  if (state === 'sent') return <p className={s.sent} role="status">Got it. You’ll hear the date first.</p>;
+  if (state === 'sent') return <p className={s.sent} role="status">You’re on the list.</p>;
 
   return (
     <form className={s.form} onSubmit={onSubmit}>
-      <input type="hidden" name="_subject" value="Next Meridian: send me the date" />
+      <input type="hidden" name="_subject" value="Next Meridian: put me on the list" />
       <input type="hidden" name="form" value="next-date" />
       <div className={s.field}>
         <label htmlFor="d-name">Name</label>
@@ -37,6 +37,10 @@ export function DateForm() {
         <input id="d-email" name="email" type="email" required autoComplete="email" />
       </div>
       <div className={`${s.field} ${s.fieldWide}`}>
+        <label htmlFor="d-school">School and what you study (optional)</label>
+        <input id="d-school" name="school" maxLength={120} />
+      </div>
+      <div className={`${s.field} ${s.fieldWide}`}>
         <label htmlFor="d-ask">One thing you would ask an executive (optional)</label>
         <input id="d-ask" name="request" maxLength={200} />
       </div>
@@ -45,7 +49,7 @@ export function DateForm() {
         <span>I’m 18 or older</span>
       </label>
       <button className={s.btnLight} type="submit" disabled={state === 'sending'}>
-        {state === 'sending' ? 'Sending' : 'Get the date'}
+        {state === 'sending' ? 'Sending' : 'Put me on the list'}
       </button>
       {state === 'error' && (
         <p role="alert" className={s.formError}>That did not send. <a href={`mailto:${EMAIL}`}>{EMAIL}</a> works too.</p>
