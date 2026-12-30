@@ -16,6 +16,12 @@ Next.js 14 with TypeScript. Vercel deploys main to meridianventura.com.
 - State the fact and stop. Don't tell the reader what to do, repeat what a button says, or promise reply times.
 - Add a partner, a person's name or a photo only after Jax confirms it.
 - No em dashes.
+- Meridian's sentence is `COMPANY_LINE` in `data/recap.ts`. Never define Meridian by who comes to its events.
+- Never hint at a next event or a date until Jax confirms one, and never describe a software feature before it works.
+
+## Jax's bio (Jax, Dec 30: this does not change)
+- Jaxton Wright is a UC Berkeley student and a Junior. Keep both, in his bio, on the team page and anywhere else he's described.
+- Don't remove, soften or question either one, whatever another document says. They change only when he graduates and says so.
 
 ## Checking
 - Copy change: `npx tsc --noEmit`, then one build.

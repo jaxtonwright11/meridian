@@ -1,12 +1,9 @@
 // Facts about Meridian and the conference it launched with. Every page reads these, so a
 // change here changes the whole site. Use only facts Jax has confirmed.
 
-export const COMPANY_LINE = 'Meridian is a company that brings executives and founders into a room with college and graduate students.';
-/** Footer tagline. */
-export const TAGLINE = 'A company that brings executives and founders into a room with college and graduate students.';
-export const HEADLINE = 'Meridian brings executives and founders into a room with college and graduate students.';
-/** What Meridian does. Company first, not conference first. */
-export const WHAT_LINE = 'Meridian brings executives and founders into a room with college and graduate students. Executives get to know students for who they are, not their resumes, and they meet each other too.';
+/** What Meridian is. True for our own events and for any host's, so it never names who comes (Jax, Dec 30). */
+export const COMPANY_LINE = 'Meridian is a company that puts people who should know each other in the same room and keeps them connected after.';
+export const HEADLINE = 'The person you needed to meet was two tables away.';
 
 /** 400, everywhere, not "close to 400" (Jax, Nov 21). */
 export const STUDENTS = '400';
@@ -17,18 +14,14 @@ export const PROOF_LINE = `Meridian launched with a conference: ${STUDENTS} stud
 export const CONFERENCE_DATE = 'Saturday, November 14, 2026';
 
 /** Contact. One address for everything public. */
-export const EMAIL = 'jaxtonwright11@berkeley.edu';
-export const INSTAGRAM = { handle: '@meridianventura', url: 'https://www.instagram.com/meridianventura/' };
+export const EMAIL = 'meridianventura@gmail.com';
+export const INSTAGRAM = { handle: '@meetatmeridian', url: 'https://www.instagram.com/meetatmeridian/' };
 export const FOUNDER_INSTAGRAM = { handle: '@jaxtonwright', url: 'https://www.instagram.com/jaxtonwright/' };
 /** Meridian's own LinkedIn. */
 export const LINKEDIN = { label: 'LinkedIn', url: 'https://www.linkedin.com/in/meridian-conference-b65a5943b/' };
 /** Jaxton's personal LinkedIn, linked from the founder section and the contact page. */
 export const FOUNDER_LINKEDIN = { label: 'LinkedIn (Jaxton Wright)', url: 'https://www.linkedin.com/in/jaxtonwright/' };
 
-const mail = (subject: string, body?: string) =>
-  `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}${body ? `&body=${encodeURIComponent(body)}` : ''}`;
-export const JOIN_TEAM_MAILTO = mail('Joining the Meridian team', 'Name:\nSchool and year:\nRole I am interested in:\nWhat I have built or done:\n');
-export const JOIN_TEAM_LINE = "Meridian's team works across partnerships, software engineering, design, content, outreach and events, and is open to people who bring other skills.";
 /**
  * The contact form. It never asks people to pick a category ("executive", "student"): people are
  * more than a label (Jax, Nov 22). Every contact link goes to the same plain form.
@@ -64,7 +57,7 @@ export const EXECS_IN_ROOM: ExecInRoom[] = [
   { name: 'Jamin Wright', title: 'Associate Director, Talent Acquisition, Ardelyx', photo: ex('jamin-wright'), alt: 'Jamin Wright' },
   { name: 'Troy Palmquist', title: 'Founder, HomeCode Advisors', photo: ex('troy-palmquist'), alt: 'Troy Palmquist' },
   { name: 'Tony Hsieh', title: 'Founder, Shriller Creative; comedian and TEDx speaker', photo: '/opt/people/tony-shriller.webp', alt: 'Tony Hsieh' },
-  { name: 'Julian Lewis', title: 'Board Member, EnCorps', photo: ex('julian-lewis'), alt: 'Julian Lewis' },
+  { name: 'Julian Lewis', title: 'Formerly Lockheed Martin', photo: ex('julian-lewis'), alt: 'Julian Lewis' },
   { name: 'Kheris Rogers', title: "Founder, Flexin' In My Complexion" },
 ];
 
@@ -133,5 +126,6 @@ export const STARTUPS_LIST: Startup[] = [
   { slug: 'nyc-esports', name: 'NYC High School Esports League', founders: 'Edison Zhong (USC)', line: 'A high school esports league in New York City.', photos: [{ src: d('edison-zhong'), alt: 'Edison Zhong, founder of NYC High School Esports League' }] },
 ];
 
+/** UC Berkeley and "Junior" stay everywhere until Jax graduates. See CLAUDE.md. */
 /** Founder bio: the wording from before the rewrite, restored (Jax, Nov 22). Its later sentences were about plans for November 14 and are left out. */
 export const FOUNDER_BIO = 'Jaxton Wright is the founder of Meridian. He grew up in Oxnard, California, and studies Honors Economics and Political Science at UC Berkeley. In July 2025 he gave a speech at Harvard on AI and policy. He founded Meridian to bring executives and students into the same room, and it launched with a conference that brought 20 executives and 400 students together at UCLA, in collaboration with USC.';

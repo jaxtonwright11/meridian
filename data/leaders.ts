@@ -193,7 +193,7 @@ export const leaders: Leader[] = [
   {
     slug: 'julian-lewis',
     name: 'Julian Lewis',
-    roles: ['Board Member, EnCorps', 'Formerly Lockheed Martin'],
+    roles: ['Formerly Lockheed Martin'],
     bioApproved: false,
     photoApproved: false,
     status: 'confirmed',

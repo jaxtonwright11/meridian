@@ -1,7 +1,7 @@
 import {
   EXECS_IN_ROOM, PHOTOS, PHOTOGRAPHERS, STUDENTS, EXECUTIVES, STARTUPS,
-  CONFERENCE_DATE, JOIN_TEAM_MAILTO, JOIN_TEAM_LINE, TEAM_PHOTO,
-  FOUNDER_BIO, FOUNDER_INSTAGRAM, FOUNDER_LINKEDIN, type ExecInRoom,
+  CONFERENCE_DATE,
+  type ExecInRoom,
 } from '@/data/recap';
 
 /** What happened on November 14, in a few short lines. */
@@ -11,7 +11,7 @@ export const RECAP_LINES = [
   `${STARTUPS} student startups pitched at Demo Day.`,
 ];
 
-const initials = (name: string) =>
+export const initials = (name: string) =>
   name.replace(/^Dr\. /, '').split(',')[0].split(' ').filter((w) => /^[A-Z]/.test(w) && w.length > 2).map((w) => w[0]).slice(0, 2).join('');
 
 function ExecCard({ e }: { e: ExecInRoom }) {
@@ -63,35 +63,3 @@ export function Gallery({ limit, credit = true }: { limit?: number; credit?: boo
     </div>
   );
 }
-
-/** The founder. */
-export function FounderStory() {
-  return (
-    <div className="v-founder">
-      <img src="/opt/unnamed__3_.webp" alt="Jaxton Wright, founder of Meridian" width={520} height={520} loading="lazy" />
-      <div>
-        <h3 className="v-founder-name">Jaxton Wright</h3>
-        <p className="v-lead">{FOUNDER_BIO}</p>
-        <p className="v-links">
-          <a href={FOUNDER_LINKEDIN.url} target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a href={FOUNDER_INSTAGRAM.url} target="_blank" rel="noopener noreferrer">Instagram {FOUNDER_INSTAGRAM.handle}</a>
-        </p>
-      </div>
-    </div>
-  );
-}
-
-/** People who want to join the team. */
-export function JoinTeam({ photo = true }: { photo?: boolean }) {
-  return (
-    <div className={photo ? 'v-join' : 'v-join v-join-plain'}>
-      <div>
-        <h2 className="v-h2" id="join-h">Join the team</h2>
-        <p className="v-lead">{JOIN_TEAM_LINE}</p>
-        <p><a className="v-btn" href={JOIN_TEAM_MAILTO}>Join the team</a></p>
-      </div>
-      {photo && <img src={TEAM_PHOTO.src} alt={TEAM_PHOTO.alt} width={1320} height={950} loading="lazy" />}
-    </div>
-  );
-}
-

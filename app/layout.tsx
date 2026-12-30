@@ -15,8 +15,8 @@ const splineMono = localFont({ src: './fonts/spline-sans-mono.woff2', weight: '3
 // One canonical description everywhere (meta, og, twitter).
 const DESCRIPTION = `${COMPANY_LINE} ${PROOF_LINE}`;
 
-const HOME_TITLE = 'Meridian: Executives, founders and students in one room';
-const SHARE_TITLE = 'Meridian: Executives, founders and students in one room';
+const HOME_TITLE = 'Meridian: People who should know each other, in the same room';
+const SHARE_TITLE = 'Meridian: People who should know each other, in the same room';
 
 
 export const metadata: Metadata = {
