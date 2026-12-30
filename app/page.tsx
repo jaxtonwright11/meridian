@@ -67,7 +67,7 @@ export default function Home() {
                 <img src="/opt/nov14/home/hosts.webp" width={900} height={600} loading="lazy" alt="A full room at round tables, facing the stage" />
                 <div>
                   <h3>Hosts</h3>
-                  <p>Universities, companies and anyone who runs events will be able to host on Meridian, and their guests stay connected too.</p>
+                  <p>Universities, companies and anyone who runs events will be able to host on Meridian and keep their guests connected after.</p>
                   <a className="tap" href={CONTACT}>Write to us</a>
                 </div>
               </article>
@@ -85,10 +85,7 @@ export default function Home() {
                   Dr. Bob Dodge helped make it happen. He was one of the {EXECUTIVES} executives who took part on
                   November 14, when Meridian launched with a conference at UCLA, in collaboration with USC.
                 </p>
-                <p>
-                  {STUDENTS} students took part, and {STARTUPS} student startups pitched. More than 40 people, most of
-                  them students, asked for help reaching an executive.
-                </p>
+                <p>{STUDENTS} students took part, and {STARTUPS} student startups pitched.</p>
               </div>
               <p className="links">
                 <a href="/conference/">See our launch</a>
@@ -132,9 +129,11 @@ export default function Home() {
                 <li key={e.name}>
                   {e.photo
                     ? <img src={e.photo} alt="" width={640} height={640} loading="lazy" />
-                    : <div className={s.blank} aria-hidden="true">{initials(e.name)}</div>}
-                  <h3>{e.name}</h3>
-                  <p>{e.company}</p>
+                    : <span className={s.blank} aria-hidden="true">{initials(e.name)}</span>}
+                  <div>
+                    <h3>{e.name}</h3>
+                    <p>{e.role}</p>
+                  </div>
                 </li>
               ))}
             </ul>
@@ -162,7 +161,7 @@ export default function Home() {
             <div>
               <h2 id="join-h">Meet at Meridian.</h2>
               <p className={s.soon}>
-                We only use this to write to you about Meridian.{' '}
+                You’ll be the first to hear when it opens. We only use this to write to you about Meridian.{' '}
                 <a href="/privacy/">Privacy</a>
               </p>
             </div>

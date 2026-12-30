@@ -27,7 +27,7 @@ export default function DemoDayPage() {
         <section className="band sand" aria-label="The startups">
           <div className="wrap">
             <DemoDay />
-            <p className="lead after">Want to meet one of these founders? <a href={CONTACT}>Write to us.</a></p>
+            <p className="lead after">Have a question for one of these startups? <a href={CONTACT}>Write to us.</a></p>
             <PhotoCredit />
           </div>
         </section>

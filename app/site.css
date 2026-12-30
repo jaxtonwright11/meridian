@@ -126,6 +126,7 @@ button.demo-photo { cursor: pointer; }
 
 @media (max-width: 759px) {
   :root { --head: 101px; }
+  .band { padding: 48px 0; }
 }
 @media (max-width: 350px) {
   .head nav a { font-size: 14.5px; }

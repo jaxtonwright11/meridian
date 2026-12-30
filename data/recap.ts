@@ -26,38 +26,39 @@ export const FOUNDER_LINKEDIN = { label: 'LinkedIn (Jaxton Wright)', url: 'https
 export const JOIN_URL = '/#join';
 export const CONTACT = '/contact/';
 
-/** `company` is what the home page shows. `title` is the full title from the stage slides. */
-export interface ExecInRoom { name: string; company: string; title: string; photo?: string; alt?: string }
+/** `role` is the short line the home page shows. `title` is the full title. */
+export interface ExecInRoom { name: string; role: string; title: string; photo?: string; alt?: string }
 const ex = (slug: string) => `/opt/nov14/exec/${slug}.webp`;
 
 /**
  * Executives, in the order Jax set (Nov 22). Titles match the stage slides: use them exactly.
  * Portraits where we have one, otherwise the best photo from the day. No "by Zoom" label.
  * Kheris Rogers: name and company only, no photo (Jax, Dec 1).
+ * Julian Lewis: Lockheed Martin is in his public EnCorps board bio, encorps.org/team/julian-arthur-lewis-msc-cm-cte/.
  * TODO(jax): headshots still wanted for Anthony Mendoza and Dr. Shanna Shaked.
  * David Meltzer and Troy Palmquist: portraits supplied by Jax (Nov 22).
  */
 export const EXECS_IN_ROOM: ExecInRoom[] = [
-  { name: 'David Meltzer', company: 'Sports 1 Marketing', title: 'Co-founder and CEO, Sports 1 Marketing · Co-creator, Entrepreneur Elevator Pitch', photo: ex('david-meltzer'), alt: 'David Meltzer' },
-  { name: 'Darren Prince', company: 'Prince Marketing Group', title: 'Founder and CEO, Prince Marketing Group; sports and celebrity agent', photo: ex('darren-prince'), alt: 'Darren Prince' },
-  { name: 'Chris Swain', company: 'USC Iovine and Young Academy', title: 'Co-founder, EA Game Innovation Lab; USC Iovine and Young Academy', photo: '/opt/people/chris-swain.webp', alt: 'Chris Swain' },
-  { name: 'Anthony Mendoza', company: 'Bath & Body Works', title: 'VP of Candles, Bath & Body Works', photo: ex('anthony-mendoza'), alt: 'Anthony Mendoza' },
-  { name: 'Carlos Gonzales', company: 'The Peggs Company', title: 'Vice President of Manufacturing, The Peggs Company', photo: ex('carlos-gonzales'), alt: 'Carlos Gonzales' },
-  { name: 'Paul C. Pereira, JD', company: 'Ardelyx', title: 'SVP, Patient Advocacy and Government Affairs, Ardelyx', photo: '/opt/people/paul-pereira.webp', alt: 'Paul C. Pereira, JD' },
-  { name: 'Dr. Naveen Vetcha', company: 'Amentum', title: 'Amentum, on contract at NASA Marshall Space Flight Center', photo: '/opt/people/naveen-vetcha.webp', alt: 'Dr. Naveen Vetcha' },
-  { name: 'Joe Killinger', company: 'Commercial Brokers International', title: 'Co-founder, Commercial Brokers International', photo: '/opt/people/joe-killinger.webp', alt: 'Joe Killinger' },
-  { name: 'Jody Stiger', company: 'LA Metro', title: 'Deputy Chief, Administrative Services Division, LA Metro Police Department of Public Safety', photo: ex('jody-stiger'), alt: 'Jody Stiger' },
-  { name: 'Dr. Ellen Junn', company: 'Formerly California State University, Stanislaus', title: 'Former President, California State University, Stanislaus', photo: '/opt/people/ellen-junn.webp', alt: 'Dr. Ellen Junn' },
-  { name: 'Dr. Bob Dodge', company: 'Physicians for Social Responsibility Los Angeles', title: 'President, Physicians for Social Responsibility Los Angeles', photo: '/opt/people/bob-dodge.webp', alt: 'Dr. Bob Dodge' },
-  { name: 'David Lash', company: "O'Melveny & Myers", title: "Managing Counsel for Pro Bono and Public Interest Services, O'Melveny & Myers", photo: ex('david-lash'), alt: 'David Lash' },
-  { name: 'Dr. Yan Searcy', company: 'California State University, Northridge', title: 'Dean, California State University, Northridge', photo: '/opt/people/yan-searcy.webp', alt: 'Dr. Yan Searcy' },
-  { name: 'Michael Kang', company: 'LMU School of Film and Television', title: 'Graduate Director of Film and Television Production, LMU School of Film and Television', photo: '/opt/people/michael-kang.webp', alt: 'Michael Kang' },
-  { name: 'Dr. Shanna Shaked', company: 'UCLA CEILS', title: 'Director, UCLA Learning Assistant Program; Senior Associate Director, UCLA CEILS', photo: ex('shanna-shaked'), alt: 'Dr. Shanna Shaked' },
-  { name: 'Jamin Wright', company: 'Ardelyx', title: 'Associate Director, Talent Acquisition, Ardelyx', photo: ex('jamin-wright'), alt: 'Jamin Wright' },
-  { name: 'Troy Palmquist', company: 'HomeCode Advisors', title: 'Founder, HomeCode Advisors', photo: ex('troy-palmquist'), alt: 'Troy Palmquist' },
-  { name: 'Tony Hsieh', company: 'Shriller Creative', title: 'Founder, Shriller Creative; comedian and TEDx speaker', photo: '/opt/people/tony-shriller.webp', alt: 'Tony Hsieh' },
-  { name: 'Julian Lewis', company: 'Formerly Lockheed Martin', title: 'Formerly Lockheed Martin', photo: ex('julian-lewis'), alt: 'Julian Lewis' },
-  { name: 'Kheris Rogers', company: "Flexin' In My Complexion", title: "Founder, Flexin' In My Complexion" },
+  { name: 'David Meltzer', role: 'Co-founder and CEO, Sports 1 Marketing', title: 'Co-founder and CEO, Sports 1 Marketing · Co-creator, Entrepreneur Elevator Pitch', photo: ex('david-meltzer'), alt: 'David Meltzer' },
+  { name: 'Darren Prince', role: 'Founder and CEO, Prince Marketing Group', title: 'Founder and CEO, Prince Marketing Group; sports and celebrity agent', photo: ex('darren-prince'), alt: 'Darren Prince' },
+  { name: 'Chris Swain', role: 'USC Iovine and Young Academy', title: 'Co-founder, EA Game Innovation Lab; USC Iovine and Young Academy', photo: '/opt/people/chris-swain.webp', alt: 'Chris Swain' },
+  { name: 'Anthony Mendoza', role: 'VP of Candles, Bath & Body Works', title: 'VP of Candles, Bath & Body Works', photo: ex('anthony-mendoza'), alt: 'Anthony Mendoza' },
+  { name: 'Carlos Gonzales', role: 'Vice President of Manufacturing, The Peggs Company', title: 'Vice President of Manufacturing, The Peggs Company', photo: ex('carlos-gonzales'), alt: 'Carlos Gonzales' },
+  { name: 'Paul C. Pereira, JD', role: 'SVP, Ardelyx', title: 'SVP, Patient Advocacy and Government Affairs, Ardelyx', photo: '/opt/people/paul-pereira.webp', alt: 'Paul C. Pereira, JD' },
+  { name: 'Dr. Naveen Vetcha', role: 'Amentum, on contract at NASA', title: 'Amentum, on contract at NASA Marshall Space Flight Center', photo: '/opt/people/naveen-vetcha.webp', alt: 'Dr. Naveen Vetcha' },
+  { name: 'Joe Killinger', role: 'Co-founder, Commercial Brokers International', title: 'Co-founder, Commercial Brokers International', photo: '/opt/people/joe-killinger.webp', alt: 'Joe Killinger' },
+  { name: 'Jody Stiger', role: 'Deputy Chief, LA Metro', title: 'Deputy Chief, Administrative Services Division, LA Metro Police Department of Public Safety', photo: ex('jody-stiger'), alt: 'Jody Stiger' },
+  { name: 'Dr. Ellen Junn', role: 'Former President, California State University, Stanislaus', title: 'Former President, California State University, Stanislaus', photo: '/opt/people/ellen-junn.webp', alt: 'Dr. Ellen Junn' },
+  { name: 'Dr. Bob Dodge', role: 'President, Physicians for Social Responsibility Los Angeles', title: 'President, Physicians for Social Responsibility Los Angeles', photo: '/opt/people/bob-dodge.webp', alt: 'Dr. Bob Dodge' },
+  { name: 'David Lash', role: "Managing Counsel, O'Melveny & Myers", title: "Managing Counsel for Pro Bono and Public Interest Services, O'Melveny & Myers", photo: ex('david-lash'), alt: 'David Lash' },
+  { name: 'Dr. Yan Searcy', role: 'Dean, California State University, Northridge', title: 'Dean, California State University, Northridge', photo: '/opt/people/yan-searcy.webp', alt: 'Dr. Yan Searcy' },
+  { name: 'Michael Kang', role: 'Graduate Director, LMU School of Film and Television', title: 'Graduate Director of Film and Television Production, LMU School of Film and Television', photo: '/opt/people/michael-kang.webp', alt: 'Michael Kang' },
+  { name: 'Dr. Shanna Shaked', role: 'Director, UCLA Learning Assistant Program', title: 'Director, UCLA Learning Assistant Program; Senior Associate Director, UCLA CEILS', photo: ex('shanna-shaked'), alt: 'Dr. Shanna Shaked' },
+  { name: 'Jamin Wright', role: 'Associate Director, Talent Acquisition, Ardelyx', title: 'Associate Director, Talent Acquisition, Ardelyx', photo: ex('jamin-wright'), alt: 'Jamin Wright' },
+  { name: 'Troy Palmquist', role: 'Founder, HomeCode Advisors', title: 'Founder, HomeCode Advisors', photo: ex('troy-palmquist'), alt: 'Troy Palmquist' },
+  { name: 'Tony Hsieh', role: 'Founder, Shriller Creative', title: 'Founder, Shriller Creative; comedian and TEDx speaker', photo: '/opt/people/tony-shriller.webp', alt: 'Tony Hsieh' },
+  { name: 'Julian Lewis', role: 'Formerly Lockheed Martin', title: 'Formerly Lockheed Martin', photo: ex('julian-lewis'), alt: 'Julian Lewis' },
+  { name: 'Kheris Rogers', role: "Flexin' In My Complexion", title: "Founder, Flexin' In My Complexion" },
 ];
 
 export interface Photo { src: string; alt: string }
