@@ -42,7 +42,7 @@ export function RequestTable() {
               </div>
             </div>
             <ul>
-              <li><Letter l={t.executive.letter} executive /><p><strong>{t.executive.who}</strong></p></li>
+              <li><Letter l={t.executive.letter} executive /><p><span className={s.seatKind}>Executive</span><strong>{t.executive.who}</strong></p></li>
               {t.others.map((o) => (
                 <li key={o.ask}><Letter l={o.letter} /><p><strong>{o.who}</strong>“{o.ask}”</p></li>
               ))}
