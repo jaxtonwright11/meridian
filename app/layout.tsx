@@ -1,16 +1,13 @@
 import type { Metadata } from 'next';
 import localFont from 'next/font/local';
-import './globals.css';
 import './site.css';
 import { SITE_NAME } from '@/config';
 import { COMPANY_LINE, PROOF_LINE, INSTAGRAM, LINKEDIN } from '@/data/recap';
 import { OG_IMAGE } from '@/lib/meta';
-import { RevealOnScroll } from '@/components/RevealOnScroll';
 
 // Fonts live in the repo so a build never waits on Google.
 const fraunces = localFont({ src: './fonts/fraunces.woff2', weight: '100 900', variable: '--font-fraunces', display: 'swap' });
 const hanken = localFont({ src: './fonts/hanken-grotesk.woff2', weight: '100 900', variable: '--font-hanken', display: 'swap' });
-const splineMono = localFont({ src: './fonts/spline-sans-mono.woff2', weight: '300 700', variable: '--font-mono', display: 'swap' });
 
 // One canonical description everywhere (meta, og, twitter).
 const DESCRIPTION = `${COMPANY_LINE} ${PROOF_LINE}`;
@@ -67,7 +64,7 @@ export default function RootLayout({
   return (
     <html suppressHydrationWarning
       lang="en"
-      className={`${fraunces.variable} ${hanken.variable} ${splineMono.variable}`}
+      className={`${fraunces.variable} ${hanken.variable}`}
     >
       <head>
         {/* POSTHOG SNIPPET - JAX TO ADD KEY HERE */}
@@ -76,7 +73,6 @@ export default function RootLayout({
       <body>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ORG_JSONLD) }} />
         {children}
-        <RevealOnScroll />
       </body>
     </html>
   );

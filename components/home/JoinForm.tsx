@@ -40,7 +40,7 @@ export function JoinForm() {
       {state === 'error' && (
         <p role="alert" className={s.formError}>That did not send. <a href={`mailto:${EMAIL}`}>{EMAIL}</a> works too.</p>
       )}
-      <button className={s.btnLight} type="submit" disabled={state === 'sending'}>
+      <button className="btn" type="submit" disabled={state === 'sending'}>
         {state === 'sending' ? 'Sending' : 'Join Meridian'}
       </button>
     </form>

@@ -4,7 +4,7 @@ import { Nav } from '@/components/Nav';
 import { Footer } from '@/components/Footer';
 import { DemoDay } from '@/components/site/DemoDay';
 import { PhotoCredit } from '@/components/site/recap';
-import { CONFERENCE_DATE, STARTUPS } from '@/data/recap';
+import { CONFERENCE_DATE, CONTACT, STARTUPS } from '@/data/recap';
 
 export const metadata: Metadata = pageMeta(
   'Demo Day',
@@ -14,24 +14,25 @@ export const metadata: Metadata = pageMeta(
 
 export default function DemoDayPage() {
   return (
-    <div className="m-page v-page">
+    <>
       <Nav />
       <main id="main">
-        <section className="v-section v-top">
-          <div className="v-wrap">
-            <p className="v-eyebrow">{CONFERENCE_DATE} · UCLA</p>
-            <h1 className="v-h1">Demo Day.</h1>
-            <p className="v-lead">{STARTUPS} student startups pitched to a room of executives and students at the conference Meridian launched with.</p>
+        <section className="band top">
+          <div className="wrap">
+            <h1>Demo Day.</h1>
+            <p className="when">{CONFERENCE_DATE} · UCLA</p>
+            <p className="lead">{STARTUPS} student startups pitched to a room of executives and students at the conference Meridian launched with.</p>
           </div>
         </section>
-        <section className="v-section v-tint" aria-label="The startups">
-          <div className="v-wrap">
+        <section className="band sand" aria-label="The startups">
+          <div className="wrap">
             <DemoDay />
+            <p className="lead after">Have a question for one of these startups? <a href={CONTACT}>Write to us.</a></p>
             <PhotoCredit />
           </div>
         </section>
       </main>
       <Footer />
-    </div>
+    </>
   );
 }

@@ -10,26 +10,25 @@ export const metadata: Metadata = pageMeta(
   '/past/',
 );
 
-// Linked from About and the footer only. Never name the December 2025 event or the
+// Not linked from the site's menus. Never name the December 2025 event or the
 // organizations tied to it (Jax, Nov 21). The numbers are the ones already on the site.
 export default function BeforeMeridianPage() {
   return (
-    <div className="m-page v-page">
+    <>
       <Nav />
       <main id="main">
-        <section className="v-section v-top">
-          <div className="v-wrap">
-            <p className="v-eyebrow">December 2025</p>
-            <h1 className="v-h1">Before Meridian.</h1>
-            <p className="v-lead">
+        <section className="band top">
+          <div className="wrap">
+            <h1>Before Meridian.</h1>
+            <p className="lead">
               A December 2025 event Jaxton organized before founding Meridian, where 150 students met
               executives from Netflix, OpenAI and Chase Bank.
             </p>
-            <div className="v-pair">
-              <img src="/opt/before-panel.webp" alt="A panel of five speakers with Jaxton Wright moderating, December 2025" width={1200} height={547} loading="lazy" />
-              <img src="/opt/img_1728.webp" alt="A speaker with a microphone addressing the room, December 2025" width={1178} height={720} loading="lazy" />
+            <div className="pair">
+              <img className="round" src="/opt/before-panel.webp" alt="A panel of five speakers with Jaxton Wright moderating, December 2025" width={1200} height={547} loading="lazy" />
+              <img className="round" src="/opt/img_1728.webp" alt="A speaker with a microphone addressing the room, December 2025" width={1178} height={720} loading="lazy" />
             </div>
-            <blockquote className="v-quote">
+            <blockquote className="quote">
               <p>
                 &ldquo;I had an amazing time speaking on my experience and being able to hear the experiences
                 of so many other talented individuals.&rdquo;
@@ -39,10 +38,10 @@ export default function BeforeMeridianPage() {
           </div>
         </section>
 
-        <section className="v-section v-tint" aria-labelledby="principals-h">
-          <div className="v-wrap">
-            <h2 id="principals-h" className="v-h2">Schools that shared it</h2>
-            <ul className="v-names v-names-2">
+        <section className="band sand" aria-labelledby="principals-h">
+          <div className="wrap">
+            <h2 id="principals-h">Schools that shared it</h2>
+            <ul className="names">
               {principals.map((p) => (
                 <li key={p.name}><strong>{p.name}</strong><span>{p.title}{p.org ? `, ${p.org}` : ''}</span></li>
               ))}
@@ -51,6 +50,6 @@ export default function BeforeMeridianPage() {
         </section>
       </main>
       <Footer />
-    </div>
+    </>
   );
 }

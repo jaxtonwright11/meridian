@@ -3,7 +3,6 @@ import { pageMeta } from '@/lib/meta';
 import { Nav } from '@/components/Nav';
 import { Footer } from '@/components/Footer';
 import { EMAIL as CONTACT_EMAIL } from '@/data/recap';
-import styles from './terms.module.css';
 
 export const metadata: Metadata = pageMeta(
   'Terms',
@@ -16,16 +15,17 @@ export const metadata: Metadata = pageMeta(
 export default function TermsPage() {
   return (
     <>
-      <Nav trail={[{ label: 'Meridian', href: '/' }, { label: 'Terms' }]} />
-      <main id="main" className={styles.main}>
-        <section className={styles.section}>
-          <div className="container">
-            <div className={`chunk ${styles.doc}`}>
-              <p className="eyebrow">Terms</p>
-              <h1 className={styles.headline}>Terms of Use</h1>
-              <p className={styles.meta}>Last updated December 30, 2026.</p>
-
-              <div className={styles.body}>
+      <Nav />
+      <main id="main">
+        <section className="band top sand">
+          <div className="wrap">
+            <h1>Terms of Use</h1>
+            <p className="lead">Last updated December 30, 2026.</p>
+          </div>
+        </section>
+        <section className="band">
+          <div className="wrap">
+              <div className="doc">
                 <h2>1. About Meridian</h2>
                 <p>
                   Meridian is a company that puts people who should know each other in the same room and keeps them connected after. These terms cover meridianventura.com, the Meridian network, and the conference Meridian launched with on November 14, 2026. Using this site, joining the network, or attending a Meridian event means you agree to them.
@@ -92,7 +92,6 @@ export default function TermsPage() {
                   <a href={`mailto:${CONTACT_EMAIL}?subject=Terms`}>{CONTACT_EMAIL}</a>.
                 </p>
               </div>
-            </div>
           </div>
         </section>
       </main>

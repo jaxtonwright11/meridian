@@ -35,7 +35,7 @@ export const founder: TeamMember = {
   year: 'Junior',
   major: 'Honors Economics and Political Science',
   approved: true,
-  photo: p('jaxton-wright'),
+  photo: '/opt/nov14/home/founder.webp',
 };
 
 const all: TeamMember[] = [
