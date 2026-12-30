@@ -33,8 +33,6 @@ export function JoinForm() {
       <input id="j-email" name="email" type="email" required autoComplete="email" />
       <label htmlFor="j-org">School or company (optional)</label>
       <input id="j-org" name="organization" autoComplete="organization" maxLength={120} />
-      <label htmlFor="j-ask">One thing you want help with (optional)</label>
-      <textarea id="j-ask" name="request" rows={2} maxLength={300} />
       <label className={s.check}>
         <input type="checkbox" name="adult" value="yes" required />
         <span>I’m 18 or older</span>

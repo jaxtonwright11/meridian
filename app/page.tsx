@@ -14,7 +14,7 @@ import s from '@/components/home/Home.module.css';
 export const metadata: Metadata = { alternates: { canonical: '/' } };
 
 // The problem, what Meridian is, then the proof. The conference has its own page.
-// Say only what is true today: no feature is described here before it works (Jax, Dec 30).
+// The Before, At the event and After lines are Jax's own words (Dec 30). Never mention matching.
 export default function Home() {
   return (
     <div className="m-page v-page">
@@ -30,9 +30,9 @@ export default function Home() {
           </div>
           <figure className={s.openPhoto}>
             <picture>
-              <source media="(max-width: 859px)" srcSet="/opt/nov14/home/room-phone.webp" />
-              <img src="/opt/nov14/home/room-wide.webp" width={2200} height={934} fetchPriority="high"
-                alt="A full room of students and executives at round tables, with Jaxton Wright speaking on stage" />
+              <source media="(max-width: 859px)" srcSet="/opt/nov14/home/talk-phone.webp" />
+              <img src="/opt/nov14/home/talk-wide.webp" width={2400} height={1347} fetchPriority="high"
+                alt="An executive in a brown jacket talking with two people, with a full room behind them" />
             </picture>
             <figcaption>November 14, 2026 at UCLA, in collaboration with USC.</figcaption>
           </figure>
@@ -54,8 +54,21 @@ export default function Home() {
           <img src="/opt/nov14/gallery/mendoza.webp" width={1200} height={800} loading="lazy"
             alt="Anthony Mendoza talking with a circle of students who have their phones out" />
           <div className={s.keepText}>
-            <h2 id="keep-h" className={s.h2}>Keep the people you met.</h2>
-            <p>Meridian runs events and makes the software that goes with them. The software is there so you don’t lose the people you met.</p>
+            <h2 id="keep-h" className={s.h2}>The room is half of it. The software is the other half.</h2>
+            <dl>
+              <div>
+                <dt>Before</dt>
+                <dd>Your profile says the one thing you want help with, and you can see who else is coming.</dd>
+              </div>
+              <div>
+                <dt>At the event</dt>
+                <dd>Your request picks your table.</dd>
+              </div>
+              <div>
+                <dt>After</dt>
+                <dd>You keep the people you met and follow up in the same place.</dd>
+              </div>
+            </dl>
           </div>
         </section>
 
@@ -127,9 +140,9 @@ export default function Home() {
         <section className={s.join} id="join" aria-labelledby="join-h">
           <div className={`${s.wrap} ${s.joinRow}`}>
             <div>
-              <h2 id="join-h" className={s.h2}>Who do you want to meet?</h2>
+              <h2 id="join-h" className={s.h2}>Meet at Meridian.</h2>
               <p className={s.small}>
-                We use this to introduce people who should know each other. We can’t promise an introduction.{' '}
+                We only use this to write to you about Meridian.{' '}
                 <a href="/privacy/">Privacy</a>
               </p>
             </div>

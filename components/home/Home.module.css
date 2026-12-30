@@ -26,10 +26,9 @@
 
 /* One request, one table. The section takes the color of the field. */
 .request { color: #fff; padding: 28px 0 44px; transition: background-color .3s; }
-.pick { display: flex; gap: 0; margin: 0; }
-.fieldName { margin: 10px 0 26px; font-size: 15px; line-height: 1.4; color: #fff; }
-.pick button { width: 60px; height: 60px; border: 2px solid #fff; border-right-width: 0; border-radius: 0; background: transparent; color: #fff; font: 700 26px/1 var(--font-hanken), system-ui, sans-serif; cursor: pointer; }
-.pick button:last-child { border-right-width: 2px; }
+.pick { display: grid; grid-template-columns: 1fr 1fr; margin: 0 0 28px; padding: 0 2px 2px 0; }
+.pick button { display: grid; grid-template-columns: 26px 1fr; gap: 8px; align-items: center; min-height: 60px; margin: 0 -2px -2px 0; padding: 8px 10px; border: 2px solid #fff; border-radius: 0; background: transparent; color: #fff; font: 600 14.5px/1.2 var(--font-hanken), system-ui, sans-serif; text-align: left; cursor: pointer; }
+.pick button b { font-size: 26px; line-height: 1; text-align: center; }
 .pick button:hover { background: rgba(255, 255, 255, .16); }
 .pick button[aria-pressed="true"] { background: #fff; color: #1E1B18; }
 .pick button:focus-visible { outline: 3px solid #F0D695; outline-offset: 3px; position: relative; }
@@ -38,30 +37,34 @@
 .askWho { margin: 16px 0 0; font-size: 16px; line-height: 1.4; color: #fff; }
 .tableBox { margin-top: 28px; background: #fff; color: var(--ink); padding: 20px 18px 8px; }
 .tableBox h3 { margin: 0; font: 700 17px/1.3 var(--font-hanken), system-ui, sans-serif; color: var(--ink); }
-.tableHead { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
-/* The table: the same letters as the list, seated around it. The one at the bottom is the person asking. */
-.round { position: relative; flex: none; width: 118px; height: 118px; margin: 26px 34px 34px 26px; border-radius: 50%; background: #EFE4CF; box-shadow: inset 0 0 0 1px #D8C6A4; }
-.round .letter { position: absolute; width: 38px; height: 38px; font-size: 18px; transform: translate(-50%, -50%); }
-.round .letter:nth-child(1) { left: 50%; top: 0; }
-.round .letter:nth-child(2) { left: 100%; top: 50%; }
-.round .letter:nth-child(3) { left: 50%; top: 100%; }
-.round .letter:nth-child(4) { left: 0; top: 50%; }
+/* The table: the same fields as the list, seated around it. The one at the bottom is the person asking. */
+.round { position: relative; display: grid; grid-template-columns: repeat(2, auto); justify-content: space-between; gap: 14px 0; max-width: 290px; margin: 18px auto 22px; }
+.round::before { content: ''; position: absolute; left: 50%; top: 50%; width: 164px; height: 164px; transform: translate(-50%, -50%); border-radius: 50%; background: #EFE4CF; box-shadow: inset 0 0 0 1px #D8C6A4; }
+.seat { position: relative; box-sizing: border-box; width: 118px; min-height: 68px; padding: 7px 8px 8px; color: #fff; font: 600 13px/1.15 var(--font-hanken), system-ui, sans-serif; }
+.seat b { display: block; margin-bottom: 3px; font-size: 20px; line-height: 1; }
+.seat:nth-child(1), .seat:nth-child(3) { grid-column: 1 / -1; justify-self: center; }
+.seat:nth-child(2) { grid-area: 2 / 2; }
+.seat:nth-child(4) { grid-area: 2 / 1; }
+.seat:nth-child(3) { grid-row: 3; }
 .tableBox ul { list-style: none; margin: 10px 0 0; padding: 0; }
 .tableBox li { display: grid; grid-template-columns: 48px 1fr; gap: 14px; align-items: center; min-height: 88px; padding: 12px 0; border-top: 1px solid rgba(30, 27, 24, .18); }
 .tableBox p { margin: 0; font-size: 17px; line-height: 1.38; color: var(--ink); }
 .tableBox strong { display: block; font-size: 15px; font-weight: 700; }
 .tableBox li:first-child strong { font-size: 19px; line-height: 1.3; }
+.field { display: block; font-size: 14.5px; color: var(--stone); }
 .seatKind { display: block; font-size: 15px; color: var(--gold-deep); font-weight: 700; }
 .letter { display: grid; place-items: center; width: 48px; height: 48px; color: #fff; font: 700 23px/1 var(--font-hanken), system-ui, sans-serif; }
 .gold { box-shadow: 0 0 0 4px #E3B94F; }
 .rule { margin: 28px 0 0; font-size: 20px; font-weight: 600; line-height: 1.4; color: #fff; }
 .note { margin: 8px 0 0; font-size: 15px; line-height: 1.5; color: #fff; opacity: .92; }
 
-/* Keep the people you met */
+/* The software */
 .keep { padding: 0; background: #fff; }
 .keep img { display: block; width: 100%; height: auto; }
 .keepText { padding: 34px 20px 64px; }
-.keepText p { margin: 16px 0 0; font-size: 20px; line-height: 1.5; color: var(--ink); max-width: 32em; text-wrap: pretty; }
+.keepText dl { margin: 26px 0 0; display: grid; gap: 20px; }
+.keepText dt { padding-top: 12px; border-top: 3px solid var(--ink); font: 700 19px/1.3 var(--font-hanken), system-ui, sans-serif; color: var(--ink); }
+.keepText dd { margin: 5px 0 0; font-size: 19px; line-height: 1.5; color: var(--ink); text-wrap: pretty; }
 
 /* Why people come */
 .why { background: var(--paper); padding: 64px 0 60px; }
@@ -95,14 +98,15 @@
 .form { display: grid; }
 .form label { margin: 16px 0 6px; font-size: 16px; font-weight: 600; color: #FBF6EA; }
 .form label:first-of-type { margin-top: 0; }
-.form input:not([type="checkbox"]), .form textarea { width: 100%; min-height: 52px; padding: 12px 14px; border: 0; border-radius: 0; background: #FBF6EA; color: #1E1B18; font: 400 17px/1.4 var(--font-hanken), system-ui, sans-serif; resize: vertical; }
-.form input:focus-visible, .form textarea:focus-visible { outline: 3px solid #E3C37C; outline-offset: 2px; }
+.form input:not([type="checkbox"]) { width: 100%; min-height: 52px; padding: 12px 14px; border: 0; border-radius: 0; background: #FBF6EA; color: #1E1B18; font: 400 17px/1.4 var(--font-hanken), system-ui, sans-serif; }
+.form input:focus-visible { outline: 3px solid #E3C37C; outline-offset: 2px; }
 .form .check { display: flex; align-items: center; gap: 12px; min-height: 48px; margin: 12px 0; }
 .check input { width: 24px; height: 24px; accent-color: #E3C37C; }
 .form .btnLight { justify-self: start; }
 .formError { margin: 0 0 12px; color: #FBF6EA; }
 .sent { margin: 0; font-family: var(--font-fraunces), Georgia, serif; font-size: 40px; line-height: 1.1; color: #FBF6EA; }
 
+@media (max-width: 359px) { .seat { width: 104px; } }
 @media (prefers-reduced-motion: reduce) { .request { transition: none; } }
 
 @media (min-width: 860px) {
@@ -113,7 +117,7 @@
   .what { font-size: 22px; max-width: 26em; }
   .first { font-size: 17.5px; max-width: 30em; margin-bottom: 28px; }
   .openPhoto { position: relative; min-height: min(700px, calc(100vh - 66px)); }
-  .openPhoto img { position: absolute; inset: 0; height: 100%; object-fit: cover; object-position: 42% 50%; }
+  .openPhoto img { position: absolute; inset: 0; height: 100%; object-fit: cover; object-position: 40% 30%; }
   .openPhoto figcaption { position: absolute; left: 0; bottom: 0; padding: 10px 16px; background: var(--espresso); }
   .problem, .proof { padding: 120px 0; }
   .problem .wrap { display: grid; grid-template-columns: 1.1fr 1fr; gap: 72px; align-items: start; }
@@ -121,19 +125,20 @@
   .problemText { margin-top: 10px; }
   .problemText p { font-size: 22px; }
   .request { padding: 48px 0 64px; }
-  .fieldName { font-size: 16px; margin-bottom: 40px; }
+  .pick { grid-template-columns: repeat(4, 1fr); margin-bottom: 44px; }
+  .pick button { min-height: 72px; padding: 10px 16px; gap: 12px; font-size: 16px; }
   .requestRow { display: grid; grid-template-columns: 1.35fr 1fr; gap: 64px; align-items: start; }
   .askBox { min-height: 420px; }
   .ask { font-size: clamp(58px, 6.9vw, 100px); line-height: .96; }
   .askWho { font-size: 18px; margin-top: 24px; }
-  .round { width: 176px; height: 176px; margin-right: 44px; }
-  .round .letter { width: 48px; height: 48px; font-size: 23px; }
+  .round { max-width: 330px; }
+  .round::before { width: 190px; height: 190px; }
   .tableBox h3 { font-size: 20px; }
   .tableBox { margin-top: 0; padding: 26px 28px 12px; }
   .rule { font-size: 26px; margin-top: 20px; }
-  .keep { display: grid; grid-template-columns: 1.3fr 1fr; align-items: center; }
-  .keepText { padding: 60px 56px; }
-  .keep img { height: 100%; max-height: 640px; object-fit: cover; }
+  .keep { display: grid; grid-template-columns: 1.3fr 1fr; }
+  .keepText { padding: 60px 56px; align-self: center; }
+  .keep img { height: 100%; min-height: 560px; object-fit: cover; }
   .why { padding: 104px 0; }
   .why dl { grid-template-columns: 1fr 1.35fr; gap: 56px; margin-top: 40px; }
   .why dd { font-size: 21px; }
