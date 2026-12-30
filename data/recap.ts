@@ -22,13 +22,12 @@ export const LINKEDIN = { label: 'LinkedIn', url: 'https://www.linkedin.com/in/m
 /** Jaxton's personal LinkedIn, linked from the founder section and the contact page. */
 export const FOUNDER_LINKEDIN = { label: 'LinkedIn (Jaxton Wright)', url: 'https://www.linkedin.com/in/jaxtonwright/' };
 
-/**
- * The contact form. It never asks people to pick a category ("executive", "student"): people are
- * more than a label (Jax, Nov 22). Every contact link goes to the same plain form.
- */
+/** Where every Join Meridian button goes. When the software opens, change this one line. */
+export const JOIN_URL = '/#join';
 export const CONTACT = '/contact/';
 
-export interface ExecInRoom { name: string; title: string; photo?: string; alt?: string }
+/** `company` is what the home page shows. `title` is the full title from the stage slides. */
+export interface ExecInRoom { name: string; company: string; title: string; photo?: string; alt?: string }
 const ex = (slug: string) => `/opt/nov14/exec/${slug}.webp`;
 
 /**
@@ -39,26 +38,26 @@ const ex = (slug: string) => `/opt/nov14/exec/${slug}.webp`;
  * David Meltzer and Troy Palmquist: portraits supplied by Jax (Nov 22).
  */
 export const EXECS_IN_ROOM: ExecInRoom[] = [
-  { name: 'David Meltzer', title: 'Co-founder and CEO, Sports 1 Marketing · Co-creator, Entrepreneur Elevator Pitch', photo: ex('david-meltzer'), alt: 'David Meltzer' },
-  { name: 'Darren Prince', title: 'Founder and CEO, Prince Marketing Group; sports and celebrity agent', photo: ex('darren-prince'), alt: 'Darren Prince' },
-  { name: 'Chris Swain', title: 'Co-founder, EA Game Innovation Lab; USC Iovine and Young Academy', photo: '/opt/people/chris-swain.webp', alt: 'Chris Swain' },
-  { name: 'Anthony Mendoza', title: 'VP of Candles, Bath & Body Works', photo: ex('anthony-mendoza'), alt: 'Anthony Mendoza' },
-  { name: 'Carlos Gonzales', title: 'Vice President of Manufacturing, The Peggs Company', photo: ex('carlos-gonzales'), alt: 'Carlos Gonzales' },
-  { name: 'Paul C. Pereira, JD', title: 'SVP, Patient Advocacy and Government Affairs, Ardelyx', photo: '/opt/people/paul-pereira.webp', alt: 'Paul C. Pereira, JD' },
-  { name: 'Dr. Naveen Vetcha', title: 'Amentum, on contract at NASA Marshall Space Flight Center', photo: '/opt/people/naveen-vetcha.webp', alt: 'Dr. Naveen Vetcha' },
-  { name: 'Joe Killinger', title: 'Co-founder, Commercial Brokers International', photo: '/opt/people/joe-killinger.webp', alt: 'Joe Killinger' },
-  { name: 'Jody Stiger', title: 'Deputy Chief, Administrative Services Division, LA Metro Police Department of Public Safety', photo: ex('jody-stiger'), alt: 'Jody Stiger' },
-  { name: 'Dr. Ellen Junn', title: 'Former President, California State University, Stanislaus', photo: '/opt/people/ellen-junn.webp', alt: 'Dr. Ellen Junn' },
-  { name: 'Dr. Bob Dodge', title: 'President, Physicians for Social Responsibility Los Angeles', photo: '/opt/people/bob-dodge.webp', alt: 'Dr. Bob Dodge' },
-  { name: 'David Lash', title: "Managing Counsel for Pro Bono and Public Interest Services, O'Melveny & Myers", photo: ex('david-lash'), alt: 'David Lash' },
-  { name: 'Dr. Yan Searcy', title: 'Dean, California State University, Northridge', photo: '/opt/people/yan-searcy.webp', alt: 'Dr. Yan Searcy' },
-  { name: 'Michael Kang', title: 'Graduate Director of Film and Television Production, LMU School of Film and Television', photo: '/opt/people/michael-kang.webp', alt: 'Michael Kang' },
-  { name: 'Dr. Shanna Shaked', title: 'Director, UCLA Learning Assistant Program; Senior Associate Director, UCLA CEILS', photo: ex('shanna-shaked'), alt: 'Dr. Shanna Shaked' },
-  { name: 'Jamin Wright', title: 'Associate Director, Talent Acquisition, Ardelyx', photo: ex('jamin-wright'), alt: 'Jamin Wright' },
-  { name: 'Troy Palmquist', title: 'Founder, HomeCode Advisors', photo: ex('troy-palmquist'), alt: 'Troy Palmquist' },
-  { name: 'Tony Hsieh', title: 'Founder, Shriller Creative; comedian and TEDx speaker', photo: '/opt/people/tony-shriller.webp', alt: 'Tony Hsieh' },
-  { name: 'Julian Lewis', title: 'Formerly Lockheed Martin', photo: ex('julian-lewis'), alt: 'Julian Lewis' },
-  { name: 'Kheris Rogers', title: "Founder, Flexin' In My Complexion" },
+  { name: 'David Meltzer', company: 'Sports 1 Marketing', title: 'Co-founder and CEO, Sports 1 Marketing · Co-creator, Entrepreneur Elevator Pitch', photo: ex('david-meltzer'), alt: 'David Meltzer' },
+  { name: 'Darren Prince', company: 'Prince Marketing Group', title: 'Founder and CEO, Prince Marketing Group; sports and celebrity agent', photo: ex('darren-prince'), alt: 'Darren Prince' },
+  { name: 'Chris Swain', company: 'USC Iovine and Young Academy', title: 'Co-founder, EA Game Innovation Lab; USC Iovine and Young Academy', photo: '/opt/people/chris-swain.webp', alt: 'Chris Swain' },
+  { name: 'Anthony Mendoza', company: 'Bath & Body Works', title: 'VP of Candles, Bath & Body Works', photo: ex('anthony-mendoza'), alt: 'Anthony Mendoza' },
+  { name: 'Carlos Gonzales', company: 'The Peggs Company', title: 'Vice President of Manufacturing, The Peggs Company', photo: ex('carlos-gonzales'), alt: 'Carlos Gonzales' },
+  { name: 'Paul C. Pereira, JD', company: 'Ardelyx', title: 'SVP, Patient Advocacy and Government Affairs, Ardelyx', photo: '/opt/people/paul-pereira.webp', alt: 'Paul C. Pereira, JD' },
+  { name: 'Dr. Naveen Vetcha', company: 'Amentum', title: 'Amentum, on contract at NASA Marshall Space Flight Center', photo: '/opt/people/naveen-vetcha.webp', alt: 'Dr. Naveen Vetcha' },
+  { name: 'Joe Killinger', company: 'Commercial Brokers International', title: 'Co-founder, Commercial Brokers International', photo: '/opt/people/joe-killinger.webp', alt: 'Joe Killinger' },
+  { name: 'Jody Stiger', company: 'LA Metro', title: 'Deputy Chief, Administrative Services Division, LA Metro Police Department of Public Safety', photo: ex('jody-stiger'), alt: 'Jody Stiger' },
+  { name: 'Dr. Ellen Junn', company: 'Formerly California State University, Stanislaus', title: 'Former President, California State University, Stanislaus', photo: '/opt/people/ellen-junn.webp', alt: 'Dr. Ellen Junn' },
+  { name: 'Dr. Bob Dodge', company: 'Physicians for Social Responsibility Los Angeles', title: 'President, Physicians for Social Responsibility Los Angeles', photo: '/opt/people/bob-dodge.webp', alt: 'Dr. Bob Dodge' },
+  { name: 'David Lash', company: "O'Melveny & Myers", title: "Managing Counsel for Pro Bono and Public Interest Services, O'Melveny & Myers", photo: ex('david-lash'), alt: 'David Lash' },
+  { name: 'Dr. Yan Searcy', company: 'California State University, Northridge', title: 'Dean, California State University, Northridge', photo: '/opt/people/yan-searcy.webp', alt: 'Dr. Yan Searcy' },
+  { name: 'Michael Kang', company: 'LMU School of Film and Television', title: 'Graduate Director of Film and Television Production, LMU School of Film and Television', photo: '/opt/people/michael-kang.webp', alt: 'Michael Kang' },
+  { name: 'Dr. Shanna Shaked', company: 'UCLA CEILS', title: 'Director, UCLA Learning Assistant Program; Senior Associate Director, UCLA CEILS', photo: ex('shanna-shaked'), alt: 'Dr. Shanna Shaked' },
+  { name: 'Jamin Wright', company: 'Ardelyx', title: 'Associate Director, Talent Acquisition, Ardelyx', photo: ex('jamin-wright'), alt: 'Jamin Wright' },
+  { name: 'Troy Palmquist', company: 'HomeCode Advisors', title: 'Founder, HomeCode Advisors', photo: ex('troy-palmquist'), alt: 'Troy Palmquist' },
+  { name: 'Tony Hsieh', company: 'Shriller Creative', title: 'Founder, Shriller Creative; comedian and TEDx speaker', photo: '/opt/people/tony-shriller.webp', alt: 'Tony Hsieh' },
+  { name: 'Julian Lewis', company: 'Formerly Lockheed Martin', title: 'Formerly Lockheed Martin', photo: ex('julian-lewis'), alt: 'Julian Lewis' },
+  { name: 'Kheris Rogers', company: "Flexin' In My Complexion", title: "Founder, Flexin' In My Complexion" },
 ];
 
 export interface Photo { src: string; alt: string }
@@ -75,12 +74,12 @@ export const TEAM_PHOTO: Photo = { src: '/opt/nov14/team.webp', alt: 'Six member
 /** Gallery, in order. Real, unaltered photos from November 14, from Jax's own shortlist. Full rooms only. */
 const g = (n: string) => `/opt/nov14/day/${n}.webp`;
 export const PHOTOS: Photo[] = [
-  { src: g('room-back'), alt: 'The full room from the back, during Dr. Bob Dodge\'s talk' },
+  { src: g('mendoza-students'), alt: 'Anthony Mendoza talking with students who have their phones out' },
   { src: g('team-laughing'), alt: 'Two members of the Meridian team laughing, with the crowd behind them' },
   { src: g('tony-crowd'), alt: 'Tony Hsieh talking with students by the windows' },
   { src: g('dodge-story'), alt: 'Dr. Bob Dodge telling a story to a student' },
   { src: g('kang-student'), alt: 'Michael Kang in conversation with a student' },
-  { src: g('founder-room'), alt: 'Jaxton Wright on stage, speaking to a full room' },
+  { src: g('stiger-stage'), alt: 'Jody Stiger speaking on stage with a microphone' },
 ];
 
 /** Photographers, each name linked. TODO(jax): confirm Catherine's link (her portfolio; no LinkedIn found). */
@@ -127,5 +126,4 @@ export const STARTUPS_LIST: Startup[] = [
 ];
 
 /** UC Berkeley and "Junior" stay everywhere until Jax graduates. See CLAUDE.md. */
-/** Founder bio: the wording from before the rewrite, restored (Jax, Nov 22). Its later sentences were about plans for November 14 and are left out. */
-export const FOUNDER_BIO = 'Jaxton Wright is the founder of Meridian. He grew up in Oxnard, California, and studies Honors Economics and Political Science at UC Berkeley. In July 2025 he gave a speech at Harvard on AI and policy. He founded Meridian to bring executives and students into the same room, and it launched with a conference that brought 20 executives and 400 students together at UCLA, in collaboration with USC.';
+export const FOUNDER_BIO = 'Jaxton Wright founded Meridian because a resume doesn’t show who someone is. He grew up in Oxnard, California, and is a Junior at UC Berkeley, studying Honors Economics and Political Science. In July 2025 he gave a speech at Harvard on AI and policy. Meridian launched on November 14, 2026 with a conference that brought 20 executives and 400 students together at UCLA, in collaboration with USC.';

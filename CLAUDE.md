@@ -8,6 +8,8 @@ Next.js 14 with TypeScript. Vercel deploys main to meridianventura.com.
 - `npm run lint` isn't set up. Skip it.
 - Live facts are in `data/recap.ts`: company lines, conference date, headcounts, contact and social links, executives, photos. The team is in `data/team.ts`.
 - `config.ts` only feeds the site name and the contact form address. The rest of it, and `lib/copy.ts`, are left over from before the conference.
+- Every Join Meridian button is `components/JoinButton.tsx`, and its address is `JOIN_URL` in `data/recap.ts`.
+- Styles are `app/site.css` (whole site) and `components/home/Home.module.css` (home). The only colors are the six at the top of `site.css`, with gold only for a dot. No teal (Jax, Dec 30).
 - Some pages also type November 14 directly. For a date, name or number change, search the whole repo for the old value and update every live copy.
 - `meridian-update-guide.md` and `LAUNCH-STATUS.md` describe the old site. Ignore them.
 

@@ -3,7 +3,6 @@ import { pageMeta } from '@/lib/meta';
 import { Nav } from '@/components/Nav';
 import { Footer } from '@/components/Footer';
 import { EMAIL, INSTAGRAM, LINKEDIN, FOUNDER_LINKEDIN } from '@/data/recap';
-import { ContactForm } from '@/components/ContactForm';
 
 export const metadata: Metadata = pageMeta(
   'Contact',
@@ -13,16 +12,15 @@ export const metadata: Metadata = pageMeta(
 
 export default function ContactPage() {
   return (
-    <div className="m-page v-page">
+    <>
       <Nav />
       <main id="main">
-        <section className="v-section v-top">
-          <div className="v-wrap">
-            <p className="v-eyebrow">Contact</p>
-            <h1 className="v-h1">Contact us.</h1>
-            <p className="v-lead"><a href={`mailto:${EMAIL}`}>{EMAIL}</a></p>
-            <ContactForm />
-            <p className="v-links">
+        <section className="band top">
+          <div className="wrap">
+            <h1>Contact us.</h1>
+            <p className="lead">Hosting an event, writing a story, or just have a question? Write to us.</p>
+            <p className="lead"><a href={`mailto:${EMAIL}`}><strong>{EMAIL}</strong></a></p>
+            <p className="links">
               <a href={INSTAGRAM.url} target="_blank" rel="noopener noreferrer">Instagram {INSTAGRAM.handle}</a>
               <a href={LINKEDIN.url} target="_blank" rel="noopener noreferrer">{LINKEDIN.label}</a>
               <a href={FOUNDER_LINKEDIN.url} target="_blank" rel="noopener noreferrer">{FOUNDER_LINKEDIN.label}</a>
@@ -31,6 +29,6 @@ export default function ContactPage() {
         </section>
       </main>
       <Footer />
-    </div>
+    </>
   );
 }
