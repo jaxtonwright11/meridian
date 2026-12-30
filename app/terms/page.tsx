@@ -33,12 +33,12 @@ export default function TermsPage() {
 
                 <h2>2. The Meridian Network</h2>
                 <p>
-                  The Meridian network is the students, executives, companies, and organizations Meridian works with. You join it when you send Meridian your information through this site, a registration form, a network form, or by email. Meridian decides who it connects, and may decline or end anyone&apos;s place in the network.
+                  The Meridian network is the students, executives, companies, and organizations Meridian works with. You join it when you send Meridian your information through this site, a registration form, a network form, or by email. The Join Meridian form on the home page is only for updates about Meridian, and sending it does not join you to the network. Meridian decides who it connects, and may decline or end anyone&apos;s place in the network.
                 </p>
 
                 <h2>3. How Meridian Uses Your Information</h2>
                 <p>
-                  Meridian uses what you share, such as your name, email, school or company, field, and what you are looking for, to connect people in the network. That includes making introductions between students and executives, between executives, and with companies and organizations. Meridian shares your information with another member only to make an introduction or a connection you would reasonably expect, and makes introductions both sides want. Meridian does not sell or rent your information. The Privacy page explains this in more detail.
+                  Meridian uses what you share, such as your name, email, school or company, field, and what you are looking for, to connect people in the network. That includes making introductions between students and executives, between executives, and with companies and organizations. Meridian shares your information with another member only to make an introduction or a connection you would reasonably expect, and makes introductions both sides want. What you send in the Join Meridian form is only used to write to you about Meridian, not to make introductions. Meridian does not sell or rent your information. The Privacy page explains this in more detail.
                 </p>
 
                 <h2>4. Staying in Touch</h2>

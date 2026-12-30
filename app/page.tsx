@@ -55,6 +55,7 @@ export default function Home() {
             alt="Anthony Mendoza talking with a circle of students who have their phones out" />
           <div className={s.keepText}>
             <h2 id="keep-h" className={s.h2}>The room is half of it. The software is the other half.</h2>
+            <p className={s.soon}>Opening in 2027.</p>
             <dl>
               <div>
                 <dt>Before</dt>
