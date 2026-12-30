@@ -83,7 +83,7 @@ export default function Home() {
               </div>
               <div>
                 <dt>Executives and founders</dt>
-                <dd>You meet students for who they are, not their resumes, and other executives you’d want to know. You’ll choose how many people can ask you for something. Each one asks for one thing, and nobody gets your email.</dd>
+                <dd>A resume shows where someone went to school and where they’ve worked. It can’t show what they value or how hard they’ll work. The person you’d most want on your team might have the shortest resume in the room, and here you get to sit down with them. You also meet other executives and founders worth knowing.</dd>
               </div>
             </dl>
           </div>

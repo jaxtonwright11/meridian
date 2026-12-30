@@ -15,7 +15,7 @@ export const CONFERENCE_DATE = 'Saturday, November 14, 2026';
 
 /** Contact. One address for everything public. */
 export const EMAIL = 'meridianventura@gmail.com';
-export const INSTAGRAM = { handle: '@meridianventura', url: 'https://www.instagram.com/meridianventura/' };
+export const INSTAGRAM = { handle: '@meetatmeridian', url: 'https://www.instagram.com/meetatmeridian/' };
 export const FOUNDER_INSTAGRAM = { handle: '@jaxtonwright', url: 'https://www.instagram.com/jaxtonwright/' };
 /** Meridian's own LinkedIn. */
 export const LINKEDIN = { label: 'LinkedIn', url: 'https://www.linkedin.com/in/meridian-conference-b65a5943b/' };
