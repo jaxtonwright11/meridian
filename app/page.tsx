@@ -55,7 +55,7 @@ export default function Home() {
             alt="Anthony Mendoza talking with a circle of students who have their phones out" />
           <div className={s.keepText}>
             <h2 id="keep-h" className={s.h2}>Keep the people you met.</h2>
-            <p>Meridian is an event and the software that goes with it. The software is there so you don’t lose the people you met.</p>
+            <p>Meridian runs events and makes the software that goes with them. The software is there so you don’t lose the people you met.</p>
           </div>
         </section>
 

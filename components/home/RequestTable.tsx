@@ -49,7 +49,7 @@ export function RequestTable() {
             </ul>
           </div>
         </div>
-        <p className={s.rule}>On Meridian, everyone brings one request. The request picks the table.</p>
+        <p className={s.rule}>Every student brings one request. The request picks the table.</p>
         <p className={s.note}>The requests here are made up. The executives’ jobs are real, from November 14.</p>
       </div>
     </section>

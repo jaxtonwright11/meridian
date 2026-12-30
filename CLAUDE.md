@@ -16,7 +16,6 @@ Next.js 14 with TypeScript. Vercel deploys main to meridianventura.com.
 - State the fact and stop. Don't tell the reader what to do, repeat what a button says, or promise reply times.
 - Add a partner, a person's name or a photo only after Jax confirms it.
 - No em dashes.
-
 - Meridian's sentence is `COMPANY_LINE` in `data/recap.ts`. Never define Meridian by who comes to its events.
 - Never hint at a next event or a date until Jax confirms one, and never describe a software feature before it works.
 

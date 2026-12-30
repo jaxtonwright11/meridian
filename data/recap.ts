@@ -14,7 +14,7 @@ export const PROOF_LINE = `Meridian launched with a conference: ${STUDENTS} stud
 export const CONFERENCE_DATE = 'Saturday, November 14, 2026';
 
 /** Contact. One address for everything public. */
-export const EMAIL = 'jaxtonwright11@berkeley.edu';
+export const EMAIL = 'meridianteam@gmail.com';
 export const INSTAGRAM = { handle: '@meridianventura', url: 'https://www.instagram.com/meridianventura/' };
 export const FOUNDER_INSTAGRAM = { handle: '@jaxtonwright', url: 'https://www.instagram.com/jaxtonwright/' };
 /** Meridian's own LinkedIn. */

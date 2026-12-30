@@ -9,7 +9,7 @@ import { SITE_NAME } from '@/config';
 // the button, and the sections show as a row of tabs under it.
 const items = [
   { href: '/#how', label: 'How it works', match: [] as string[] },
-  { href: '/conference/', label: 'November 14', match: ['/conference'] },
+  { href: '/conference/', label: 'Our launch', match: ['/conference'] },
   { href: '/team/', label: 'Team', match: ['/team'] },
 ];
 
