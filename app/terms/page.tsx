@@ -23,12 +23,12 @@ export default function TermsPage() {
             <div className={`chunk ${styles.doc}`}>
               <p className="eyebrow">Terms</p>
               <h1 className={styles.headline}>Terms of Use</h1>
-              <p className={styles.meta}>Last updated November 22, 2026.</p>
+              <p className={styles.meta}>Last updated December 30, 2026.</p>
 
               <div className={styles.body}>
                 <h2>1. About Meridian</h2>
                 <p>
-                  Meridian is a company that brings executives and founders into a room with college and graduate students. These terms cover meridianventura.com, the Meridian network, and the conference Meridian launched with on November 14, 2026. Using this site, joining the network, or attending a Meridian event means you agree to them.
+                  Meridian is a company that puts people who should know each other in the same room and keeps them connected after. These terms cover meridianventura.com, the Meridian network, and the conference Meridian launched with on November 14, 2026. Using this site, joining the network, or attending a Meridian event means you agree to them.
                 </p>
 
                 <h2>2. The Meridian Network</h2>
@@ -73,7 +73,7 @@ export default function TermsPage() {
 
                 <h2>10. The November 14, 2026 Conference</h2>
                 <p>
-                  The conference was free, with no ticket, fee, or anything sold. Seats were capped at 400, and each attendee registered individually. Attendees agreed on the registration form to the code of conduct, photography and filming, sharing what they were looking for with attending executives, an optional and opt-in attendee directory, and parent or guardian consent for attendees under 18. Zoom attendees followed the same code of conduct and agreed not to record or redistribute other attendees without consent. These points are kept here as a record.
+                  The conference was free, with no ticket, fee, or anything sold. Seats were capped at 400, and each attendee registered individually. Attendees agreed on the registration form to the code of conduct, photography and filming, Meridian sharing what they were looking for with &ldquo;attending leaders and partner organizations,&rdquo; updates and follow-ups from Meridian before and after the event, an optional and opt-in attendee directory, and parent or guardian consent for attendees under 18. Zoom attendees followed the same code of conduct and agreed not to record or redistribute other attendees without consent. These points are kept here as a record.
                 </p>
 
                 <h2>11. Assumption of Risk and Liability</h2>

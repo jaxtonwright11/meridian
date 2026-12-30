@@ -2,7 +2,6 @@ import type { Metadata } from 'next';
 import { pageMeta } from '@/lib/meta';
 import { Nav } from '@/components/Nav';
 import { Footer } from '@/components/Footer';
-import { JoinTeam } from '@/components/site/recap';
 import { EMAIL, INSTAGRAM, LINKEDIN, FOUNDER_LINKEDIN } from '@/data/recap';
 import { ContactForm } from '@/components/ContactForm';
 
@@ -29,9 +28,6 @@ export default function ContactPage() {
               <a href={FOUNDER_LINKEDIN.url} target="_blank" rel="noopener noreferrer">{FOUNDER_LINKEDIN.label}</a>
             </p>
           </div>
-        </section>
-        <section className="v-section v-tint" aria-labelledby="join-h">
-          <div className="v-wrap"><JoinTeam photo={false} /></div>
         </section>
       </main>
       <Footer />

@@ -24,7 +24,7 @@ export function ContactForm() {
   }
 
   if (state === 'sent') {
-    return <p className="v-lead" role="status">Thank you. We will write back.</p>;
+    return <p className="v-lead" role="status">Your message is in.</p>;
   }
 
   return (

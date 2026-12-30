@@ -3,23 +3,20 @@
 import { useEffect, useRef } from 'react';
 import { usePathname } from 'next/navigation';
 import { SITE_NAME } from '@/config';
-import { JOIN_TEAM_MAILTO } from '@/data/recap';
 
-// Header on every page: wordmark, four sections, Contact us and Join the team.
+// Header on every page: wordmark, three sections and Join Meridian (the form on the home page).
 // Desktop: the sections sit in the header. Phones: the header keeps the wordmark and
-// Join the team, and the sections show as a row of tabs under it.
+// the button, and the sections show as a row of tabs under it.
 const items = [
-  { href: '/', label: 'About', match: ['/'] },
+  { href: '/#how', label: 'How it works', match: [] as string[] },
   { href: '/conference/', label: 'November 14', match: ['/conference'] },
-  { href: '/demo-day/', label: 'Demo Day', match: ['/demo-day'] },
   { href: '/team/', label: 'Team', match: ['/team'] },
 ];
 
 export function Nav({ trail }: { trail?: { label: string; href?: string }[]; home?: boolean }) {
   const path = (usePathname() || '/').replace(/\/$/, '') || '/';
   const tabsRef = useRef<HTMLElement>(null);
-  // '/' matches the home page only; Contact and Before Meridian show no current tab.
-  const isCurrent = (match: string[]) => match.some((m) => path === m || (m !== '/' && path.startsWith(m + '/')));
+  const isCurrent = (match: string[]) => match.some((m) => path === m || path.startsWith(m + '/'));
 
   // Center the current section's tab in the row. Sets the row's own scroll, never the page's.
   useEffect(() => {
@@ -41,8 +38,7 @@ export function Nav({ trail }: { trail?: { label: string; href?: string }[]; hom
             {SITE_NAME}<span>.</span>
           </a>
           <span className="v-head-actions">
-            <a className="v-btn v-btn-head" href="/contact/">Contact us</a>
-            <a className="v-btn v-btn-head v-btn-line" href={JOIN_TEAM_MAILTO}>Join the team</a>
+            <a className="v-btn v-btn-head" href="/#join">Join Meridian</a>
           </span>
           <nav className="m-nav" aria-label="Main">
             {items.map((i) => (

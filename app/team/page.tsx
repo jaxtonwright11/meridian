@@ -2,7 +2,6 @@ import type { Metadata } from 'next';
 import { pageMeta } from '@/lib/meta';
 import { Nav } from '@/components/Nav';
 import { Footer } from '@/components/Footer';
-import { JoinTeam } from '@/components/site/recap';
 import { TEAM_PHOTO } from '@/data/recap';
 import { founder, team, detailLines } from '@/data/team';
 
@@ -39,9 +38,6 @@ export default function TeamPage() {
               ))}
             </ul>
           </div>
-        </section>
-        <section className="v-section v-tint" aria-labelledby="join-h">
-          <div className="v-wrap"><JoinTeam photo={false} /></div>
         </section>
       </main>
       <Footer />

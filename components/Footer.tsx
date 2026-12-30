@@ -1,5 +1,5 @@
 import { SITE_NAME } from '@/config';
-import { TAGLINE, EMAIL, INSTAGRAM, LINKEDIN } from '@/data/recap';
+import { COMPANY_LINE, EMAIL, INSTAGRAM, LINKEDIN } from '@/data/recap';
 
 // Short on purpose: wordmark and tagline, one wrapping row of links, contact on the bottom line.
 const links = [
@@ -15,7 +15,7 @@ export function Footer() {
         <div className="v-foot-top">
           <div>
             <a className="m-logo" href="/">{SITE_NAME}<span>.</span></a>
-            <p className="v-foot-tag">{TAGLINE}</p>
+            <p className="v-foot-tag">{COMPANY_LINE}</p>
           </div>
           <nav className="v-foot-links" aria-label="Footer">
             {links.map(([l, h]) => (<a key={h} href={h}>{l}</a>))}
