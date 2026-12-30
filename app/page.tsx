@@ -60,7 +60,7 @@ export default function Home() {
                 <img src="/opt/nov14/home/executives.webp" width={900} height={600} loading="lazy" alt="Two people laughing as they talk" />
                 <div>
                   <h3>Executives and founders</h3>
-                  <p>A resume shows where someone went to school and where they’ve worked. It can’t show what they value or how hard they’ll work. The person you’d most want on your team might have the shortest resume in the room, and here you get to sit down with them.</p>
+                  <p>A resume shows where someone went to school and where they’ve worked. It can’t show what they value or how hard they’ll work. The person you’d most want on your team might have the shortest resume in the room, and here you get to sit down with them. You also meet other executives and founders worth knowing.</p>
                 </div>
               </article>
               <article className={s.card}>
