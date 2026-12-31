@@ -15,11 +15,11 @@ Next.js 14 with TypeScript. Vercel deploys main to meridianventura.com.
 
 ## Copy
 - Meridian is a company that launched with a conference. Don't call it a nonprofit, program, summit or "our first conference".
-- State the fact and stop. Don't tell the reader what to do, repeat what a button says, or promise reply times.
+- State the fact and stop. Don't tell the reader what to do (Jax, Nov 14) or repeat what a button says.
 - Add a partner, a person's name or a photo only after Jax confirms it.
 - No em dashes.
 - Meridian's sentence is `COMPANY_LINE` in `data/recap.ts`. Never define Meridian by who comes to its events.
-- Never hint at a next event or a date until Jax confirms one, and never describe a software feature before it works.
+- An event or a date goes up once Jax confirms it. A software feature that isn't out yet can be on a page if the page says so.
 
 ## Jax's bio (Jax, Dec 30: this does not change)
 - Jaxton Wright is a UC Berkeley student and a Junior. Keep both, in his bio, on the team page and anywhere else he's described.
@@ -29,3 +29,6 @@ Next.js 14 with TypeScript. Vercel deploys main to meridianventura.com.
 - Copy change: `npx tsc --noEmit`, then one build.
 - Layout change: one build, then look at the changed page on desktop and at 375px.
 - Show Jax the change before pushing to main, because main is live.
+
+## Limits (Jax, Dec 30)
+- Jax's words: "literally no limits that i never put on there should be on there". Don't add a cap, a wait or a ban Jax didn't set. If you think one is needed, ask.
