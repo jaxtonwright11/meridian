@@ -1,27 +1,34 @@
 /* Home page only. Shared pieces (band, wrap, btn, round) are in app/site.css. */
 
-/* Top */
-.top { padding: 32px 0 52px; text-align: center; overflow: clip; }
-.top h1 { max-width: 13em; margin-inline: auto; }
-.top p { margin: 16px auto 24px; max-width: 32em; font-size: 19px; line-height: 1.45; }
-.meet { --gap: 56px; --drop: 18px; position: relative; margin: 36px auto 0; }
-.meet img { width: 100%; border-radius: var(--r); }
-.right { position: absolute; inset: 0; clip-path: inset(0 0 0 60.9%); }
+/* Top. Words on plain brown; the photos come up out of the same brown, so there is no box and no edge. */
+.top { position: relative; padding: 30px 0 46px; }
+.words { position: relative; z-index: 3; }
+.top h1 { font-size: clamp(32px, 9.9vw, 46px); line-height: 1.04; letter-spacing: -.028em; }
+.line { display: block; white-space: nowrap; }
+.top p { max-width: 24em; margin-top: 14px; font-size: 19px; line-height: 1.45; }
+.top .words :global(.btn) { margin-top: 22px; }
+.photos { position: relative; height: min(97vw, 460px); margin-top: -8px; overflow: hidden; }
+.photos img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 100% 50%; transform-origin: 62% 40%; opacity: 0; }
+.photos img:first-child { object-position: 88% 50%; }
+.photos .on { opacity: 1; z-index: 1; }
+.photos::after { content: ""; position: absolute; inset: 0; z-index: 2; pointer-events: none; background: linear-gradient(to bottom, #2B1C0F 0%, rgba(43, 28, 15, .8) 6%, rgba(43, 28, 15, .35) 15%, rgba(43, 28, 15, 0) 25%, rgba(43, 28, 15, 0) 72%, rgba(43, 28, 15, .45) 87%, #2B1C0F 100%); }
+.pause { position: absolute; right: 14px; bottom: 26px; z-index: 4; width: 44px; height: 44px; display: none; align-items: center; justify-content: center; border: 1.5px solid rgba(245, 239, 227, .55); border-radius: 50%; background: rgba(43, 28, 15, .82); color: var(--cream); cursor: pointer; }
+.pause svg { width: 14px; height: 16px; fill: currentColor; }
 @media (prefers-reduced-motion: no-preference) {
-  :global(.js) .left { animation: left 1.6s cubic-bezier(.6, 0, .15, 1) .5s both paused; }
-  :global(.js) .right { animation: right 1.6s cubic-bezier(.6, 0, .15, 1) .5s both paused; }
-  :global(.js) .go .left, :global(.js) .go .right { animation-play-state: running; }
+  :global(.js) .pause { display: flex; }
+  /* One photo sinks, then the next rises, so two faces never blur together */
+  :global(.js) .photos img { transition: opacity 1.2s cubic-bezier(.4, 0, .6, 1); }
+  :global(.js) .photos .on { transition: opacity 1.8s .7s cubic-bezier(.3, 0, .3, 1); }
+  :global(.js) .photos .on, :global(.js) .photos .leaving { animation: drift 9s linear both; }
+  :global(.js) .photos.paused img { animation-play-state: paused; }
+  /* Once, on load: the first photo comes up out of the brown */
+  :global(.js) .photos::before { content: ""; position: absolute; inset: 0; z-index: 2; pointer-events: none; background: var(--brown); animation: rise 1.6s .15s cubic-bezier(.3, 0, .3, 1) both; }
+  /* The two people moving to one table, in Tables.tsx */
   :global(.js) .mover { transform: translate(var(--dx), var(--dy)); transition: transform 2.2s cubic-bezier(.6, 0, .2, 1) .4s; }
   :global(.js) .go .mover { transform: none; }
 }
-@keyframes left {
-  from { transform: translate(calc(var(--gap) / -2), var(--drop)); clip-path: inset(0 39% 0 0 round var(--r)); }
-  to { transform: none; clip-path: inset(0 39% 0 0 round var(--r) 0 0 var(--r)); }
-}
-@keyframes right {
-  from { transform: translate(calc(var(--gap) / 2), 0); clip-path: inset(0 0 0 60.9% round var(--r)); }
-  to { transform: none; clip-path: inset(0 0 0 60.9% round 0 var(--r) var(--r) 0); }
-}
+@keyframes rise { to { opacity: 0; } }
+@keyframes drift { from { transform: scale(1); } to { transform: scale(1.05); } }
 
 /* Nobody makes the introduction */
 .two { display: grid; gap: 36px; }
@@ -72,10 +79,8 @@
 .sent { font: 500 36px/1.1 var(--serif); }
 
 @media (min-width: 760px) {
-  .top { padding: 56px 0 96px; }
-  .top h1 { max-width: 16em; }
-  .top p { margin: 18px auto 28px; font-size: 21px; }
-  .meet { --gap: 120px; --drop: 34px; margin-top: 44px; }
+  .top h1 { font-size: 60px; }
+  .photos { height: 72vw; margin-top: -20px; }
   .two { grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
   .form2 { align-items: start; }
   .cards { margin-top: 40px; }
@@ -90,7 +95,17 @@
   .people p { font-size: 14.5px; line-height: 1.35; }
 }
 @media (min-width: 1000px) {
-  .meet { --gap: 220px; --drop: 45px; }
+  .top { --h: min(clamp(540px, 100svh - 136px, 840px), 56vw); min-height: var(--h); padding: 0; display: flex; flex-direction: column; justify-content: center; }
+  .words { pointer-events: none; }
+  .words > * { pointer-events: auto; }
+  .top h1 { font-size: clamp(42px, 4.15vw, 62px); line-height: 1.03; }
+  .top p { max-width: 20.5em; margin-top: 26px; font-size: 20px; line-height: 1.5; }
+  .top .words :global(.btn) { margin-top: 32px; }
+  /* The box keeps the photo's own 5:4 shape, so every screen shows the same picture */
+  .photos { position: absolute; top: 0; right: 0; width: calc(var(--h) * 1.25); height: 100%; margin: 0; }
+  .photos img, .photos img:first-child { object-position: 50% 50%; }
+  .photos::after { background: linear-gradient(to bottom, rgba(43, 28, 15, 0) 80%, rgba(43, 28, 15, .5) 100%), linear-gradient(to right, #2B1C0F 0%, #2B1C0F 13%, rgba(43, 28, 15, .93) 18.5%, rgba(43, 28, 15, .68) 23%, rgba(43, 28, 15, .33) 28%, rgba(43, 28, 15, .1) 33%, rgba(43, 28, 15, 0) 37.5%); }
+  .pause { right: 24px; bottom: 24px; }
   .two { gap: 88px; }
   .story { grid-template-columns: 400px 1fr; }
   .founder { grid-template-columns: 420px 1fr; }
