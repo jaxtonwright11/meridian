@@ -4,7 +4,6 @@ import { Footer } from '@/components/Footer';
 import { JoinButton } from '@/components/JoinButton';
 import { MovedAnchors } from '@/components/MovedAnchors';
 import { PhotoCredit, initials } from '@/components/site/recap';
-import { TopPhotos } from '@/components/home/TopPhotos';
 import { Tables } from '@/components/home/Tables';
 import { JoinForm } from '@/components/home/JoinForm';
 import {
@@ -33,12 +32,24 @@ export default function Home() {
                 <span className={s.line} key={line}>{line}{i < LINES.length - 1 ? ' ' : <span className="dot">.</span>}</span>
               ))}
             </h1>
+            <div>
+              <p>{COMPANY_LINE}</p>
+              <JoinButton />
+            </div>
           </div>
-          <TopPhotos />
-          <div className={`wrap ${s.words}`}>
-            <p>{COMPANY_LINE}</p>
-            <JoinButton />
-          </div>
+          {/* The main photo always shows a full room of people talking (Jax, Dec 31). Tall screens get a closer crop. */}
+          <picture className={s.room}>
+            <source media="(max-aspect-ratio: 1/1)" srcSet="/opt/nov14/home/room-tall.webp" />
+            <img
+              src="/opt/nov14/home/room.webp"
+              srcSet="/opt/nov14/home/room-sm.webp 1440w, /opt/nov14/home/room.webp 2400w"
+              sizes="100vw"
+              width={2400}
+              height={1041}
+              fetchPriority="high"
+              alt="A full room of people at round tables, with an executive talking to the students at the nearest one"
+            />
+          </picture>
         </section>
 
         <section className="band sand" id="about" aria-labelledby="problem-h">
