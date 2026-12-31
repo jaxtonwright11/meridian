@@ -4,7 +4,6 @@ import { Footer } from '@/components/Footer';
 import { JoinButton } from '@/components/JoinButton';
 import { MovedAnchors } from '@/components/MovedAnchors';
 import { PhotoCredit, initials } from '@/components/site/recap';
-import { Meet } from '@/components/home/Meet';
 import { Tables } from '@/components/home/Tables';
 import { JoinForm } from '@/components/home/JoinForm';
 import {
@@ -15,6 +14,10 @@ import s from '@/components/home/Home.module.css';
 
 export const metadata: Metadata = { alternates: { canonical: '/' } };
 
+// The headline in three lines, so no word is ever left alone. A new HEADLINE needs new breaks here.
+const WORDS = HEADLINE.slice(0, -1).split(' ');
+const LINES = [WORDS.slice(0, 3), WORDS.slice(3, 7), WORDS.slice(7)].map((words) => words.join(' '));
+
 // The software lines never mention matching, and there is no picture of the app until it is real.
 export default function Home() {
   return (
@@ -23,12 +26,30 @@ export default function Home() {
       <Nav />
       <main id="main">
         <section className={`dark ${s.top}`} aria-labelledby="hero-h">
-          <div className="wrap">
-            <h1 id="hero-h">{HEADLINE.slice(0, -1)}<span className="dot">.</span></h1>
-            <p>{COMPANY_LINE}</p>
-            <JoinButton />
-            <Meet />
+          <div className={`wrap ${s.words}`}>
+            <h1 id="hero-h">
+              {LINES.map((line, i) => (
+                <span className={s.line} key={line}>{line}{i < LINES.length - 1 ? ' ' : <span className="dot">.</span>}</span>
+              ))}
+            </h1>
+            <div>
+              <p>{COMPANY_LINE}</p>
+              <JoinButton />
+            </div>
           </div>
+          {/* The main photo always shows a full room of people talking (Jax, Dec 31). Tall screens get a closer crop. */}
+          <picture className={s.room}>
+            <source media="(max-aspect-ratio: 1/1)" srcSet="/opt/nov14/home/room-tall.webp" />
+            <img
+              src="/opt/nov14/home/room.webp"
+              srcSet="/opt/nov14/home/room-sm.webp 1440w, /opt/nov14/home/room.webp 2400w"
+              sizes="100vw"
+              width={2400}
+              height={1041}
+              fetchPriority="high"
+              alt="A full room of people at round tables, with an executive talking to the students at the nearest one"
+            />
+          </picture>
         </section>
 
         <section className="band sand" id="about" aria-labelledby="problem-h">
